@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <title>Services · 2earl</title>
+    <title>Services: identity, MCP gateway, Prompt share · 2earl</title>
     <meta
       name="description"
-      content="Explore all 2earl services: Account &amp; IdP, Security Token Service, MCP Gateway, Prompt Share, Emanet, KYC, CLI, and upcoming HR SaaS."
+      content="2earl services on one EU-hosted account: OIDC and SAML identity provider, token exchange, MCP gateway, Prompt share and CLI. Emanet, KYC and HR in preview."
     />
     <meta name="theme-color" content="#f7f7f8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#141315" media="(prefers-color-scheme: dark)" />
@@ -22,10 +22,10 @@
     <link rel="alternate" type="text/plain" href="https://2earl.com/llms.txt" title="LLMs.txt" />
     <meta property="og:site_name" content="2earl" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Services · 2earl" />
+    <meta property="og:title" content="Services: identity, MCP gateway, Prompt share · 2earl" />
     <meta
       property="og:description"
-      content="Explore all 2earl services: Account &amp; IdP, Security Token Service, MCP Gateway, Prompt Share, Emanet, KYC, CLI, and upcoming HR SaaS."
+      content="2earl services on one EU-hosted account: OIDC and SAML identity provider, token exchange, MCP gateway, Prompt share and CLI. Emanet, KYC and HR in preview."
     />
     <meta property="og:url" content="https://2earl.com/services" />
     <meta property="og:locale" content="en_US" />
@@ -54,7 +54,8 @@
             "name": "2earl",
             "url": "https://2earl.com/",
             "logo": "https://2earl.com/favicon.svg",
-            "email": "hello@2earl.com",
+            "email": "information@2earl.com",
+            "founder": { "@type": "Person", "name": "Ferhat Duendar" },
             "sameAs": ["https://github.com/2earl"],
             "knowsAbout": [
               "Artificial Intelligence",
@@ -69,7 +70,7 @@
               {
                 "@type": "ContactPoint",
                 "contactType": "customer support",
-                "email": "hello@2earl.com",
+                "email": "information@2earl.com",
                 "availableLanguage": ["English", "Turkish", "German"]
               },
               {
@@ -92,7 +93,7 @@
             "@id": "https://2earl.com/#website",
             "url": "https://2earl.com/",
             "name": "2earl",
-            "description": "Explore all 2earl services: Account & IdP, Security Token Service, MCP Gateway, Prompt Share, Emanet, KYC, CLI, and upcoming HR SaaS.",
+            "description": "2earl: AI solutions for everyone, built on trust.",
             "inLanguage": ["en", "tr"],
             "publisher": { "@id": "https://2earl.com/#organization" }
           },
@@ -100,8 +101,8 @@
             "@type": "WebPage",
             "@id": "https://2earl.com/services#webpage",
             "url": "https://2earl.com/services",
-            "name": "Services · 2earl",
-            "description": "Explore all 2earl services: Account & IdP, Security Token Service, MCP Gateway, Prompt Share, Emanet, KYC, CLI, and upcoming HR SaaS.",
+            "name": "Services: identity, MCP gateway, Prompt share · 2earl",
+            "description": "2earl services on one EU-hosted account: OIDC and SAML identity provider, token exchange, MCP gateway, Prompt share and CLI. Emanet, KYC and HR in preview.",
             "inLanguage": "en",
             "isPartOf": { "@id": "https://2earl.com/#website" },
             "about": { "@id": "https://2earl.com/#organization" },
@@ -124,52 +125,70 @@
             "name": "2earl Services",
             "itemListElement": [
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 1,
-                "name": "2earl Account, IdP & STS",
-                "applicationCategory": "SecurityApplication",
-                "operatingSystem": "Web",
-                "url": "https://login.2earl.com"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "2earl Account, IdP & STS",
+                  "applicationCategory": "SecurityApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://login.2earl.com"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 2,
-                "name": "2earl MCP Gateway",
-                "applicationCategory": "DeveloperApplication",
-                "operatingSystem": "Web",
-                "url": "https://mcp.2earl.com"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "2earl MCP Gateway",
+                  "applicationCategory": "DeveloperApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://mcp.2earl.com"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 3,
-                "name": "Prompt Share",
-                "applicationCategory": "ProductivityApplication",
-                "operatingSystem": "Web",
-                "url": "https://promptshare.cc"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Prompt Share",
+                  "applicationCategory": "ProductivityApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://promptshare.cc"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 4,
-                "name": "Emanet",
-                "applicationCategory": "BusinessApplication",
-                "operatingSystem": "Web",
-                "url": "https://emanet.dev"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Emanet",
+                  "applicationCategory": "BusinessApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://emanet.dev"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 5,
-                "name": "2earl KYC",
-                "applicationCategory": "BusinessApplication",
-                "operatingSystem": "Web",
-                "url": "https://kyc.2earl.com"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "2earl KYC",
+                  "applicationCategory": "BusinessApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://kyc.2earl.com"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 6,
-                "name": "2earl CLI",
-                "applicationCategory": "DeveloperApplication",
-                "operatingSystem": "macOS, Linux, Windows",
-                "url": "https://github.com/2earl/cli"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "2earl CLI",
+                  "applicationCategory": "DeveloperApplication",
+                  "operatingSystem": "macOS, Linux, Windows",
+                  "url": "https://github.com/2earl/cli"
+                }
               }
             ]
           }
@@ -258,28 +277,29 @@
             <li class="service service-emanet">
               <div class="service-head">
                 <h3>Emanet</h3>
-                <span class="status status-live">Live</span>
+                <span class="status status-soon">Preview</span>
               </div>
               <p>
-                Enterprise custody, creditor portal, and field operations platform — governed by
-                2earl organizations, custom roles, and conditional access.
+                Vehicle recovery coordination for banks and asset-management companies in Türkiye:
+                creditor portal, staff console, and field app, on 2earl organizations and roles. In
+                preview; not yet open to customers.
               </p>
               <div class="service-tags">
-                <span>Enterprise</span><span>RBAC</span><span>Audit</span>
+                <span>Türkiye</span><span>RBAC</span><span>Audit</span>
               </div>
               <a class="service-link" href="https://emanet.dev">Visit emanet.dev</a>
             </li>
             <li class="service service-kyc">
               <div class="service-head">
                 <h3>2earl KYC</h3>
-                <span class="status status-live">Live</span>
+                <span class="status status-soon">Preview</span>
               </div>
               <p>
-                Identity verification and compliance workflows for Turkey, integrated with 2earl
-                organizations, IAM permission checks, and retention policies.
+                Identity verification for Türkiye, integrated with 2earl organizations and IAM
+                permission checks. In preview; not yet available for production use.
               </p>
               <div class="service-tags">
-                <span>Compliance</span><span>KVKK</span><span>IAM</span>
+                <span>Identity verification</span><span>Türkiye</span><span>IAM</span>
               </div>
               <a class="service-link" href="https://kyc.2earl.com">Open kyc.2earl.com</a>
             </li>
@@ -309,7 +329,7 @@
               <div class="service-tags">
                 <span>Recruiting</span><span>People Ops</span><span>SaaS</span>
               </div>
-              <a class="service-link" href="/careers">See open roles &amp; plans</a>
+              <a class="service-link" href="/careers">About 2earl HR</a>
             </li>
           </ul>
         </section>
@@ -348,7 +368,7 @@
               <h3>Audit Streaming &amp; EU Residency</h3>
               <p>
                 Stream signed security events to your SIEM in real time. All account data is stored
-                in Cloudflare’s EU jurisdiction under GDPR and KVKK controls.
+                in Cloudflare’s EU jurisdiction and handled under the GDPR.
               </p>
             </article>
           </div>

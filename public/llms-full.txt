@@ -4,7 +4,7 @@ Website: https://2earl.com
 Turkish: https://2earl.com/tr
 Identity Provider: https://login.2earl.com
 Operator: Ferhat Duendar, Westfälische Straße 21, 10709 Berlin, Germany
-Contact: hello@2earl.com (general & introductions), legal@2earl.com (legal & security)
+Contact: information@2earl.com (general & introductions), legal@2earl.com (legal & security)
 GitHub: https://github.com/2earl
 
 ## 1. Mission & Principles
@@ -18,7 +18,7 @@ GitHub: https://github.com/2earl
 
 2earl welcomes builders, researchers, and people with ideas. Unlike traditional pitch-first forms, 2earl's contact flow (https://2earl.com/contact) asks visitors *not* to send their idea or pitch deck upfront — we believe trust and personal connection come first, and we want to meet people before hearing ideas.
 
-## 3. Live Ecosystem Services (https://2earl.com/services)
+## 3. Ecosystem Services (https://2earl.com/services)
 
 - **2earl Account, IdP & STS (https://login.2earl.com)**:
   - Passwordless authentication (Passkeys/WebAuthn, Google, one-time email codes).
@@ -34,11 +34,11 @@ GitHub: https://github.com/2earl
 - **Prompt Share (https://promptshare.cc)**:
   - Reusable parameterized prompts (`{{topic}}`, `{{tone=friendly}}`) with version history and encrypted shared working sessions across AI assistants.
 
-- **Emanet (https://emanet.dev)**:
-  - Enterprise custody, creditor portal, and field operations platform secured by 2earl organizations and IAM.
+- **Emanet (https://emanet.dev — preview, not yet open to customers)**:
+  - Vehicle recovery coordination for banks and asset-management companies in Türkiye: creditor portal, staff console and field app, on 2earl organizations and IAM.
 
-- **2earl KYC (https://kyc.2earl.com)**:
-  - Identity verification and compliance workflows for Turkey under KVKK and GDPR controls.
+- **2earl KYC (https://kyc.2earl.com — preview, not yet available for production use)**:
+  - Identity verification for Türkiye, integrated with 2earl organizations and IAM.
 
 - **2earl CLI (https://github.com/2earl/cli)**:
   - Terminal client using OAuth 2.1 PKCE and RFC 8628 Device Authorization Grant.
@@ -50,10 +50,8 @@ GitHub: https://github.com/2earl
 
 - Stored in Cloudflare D1 and Workers KV within Cloudflare's **EU jurisdiction**.
 - Zero passwords stored; session cookies, tokens, and codes are stored only as hashes; TOTP secrets and session texts are encrypted.
-- TLS 1.2+ with HSTS, strict Content-Security-Policy, and immutable 90-day security audit logs.
+- TLS 1.2+ with HSTS, strict Content-Security-Policy, and a security log kept for 90 days.
 
-## 5. Open Roles (https://2earl.com/careers)
+## 5. Careers (https://2earl.com/careers)
 
-- Founding Full-Stack Engineer (TypeScript, Cloudflare Workers, D1 — Remote / Berlin)
-- Applied AI & MCP Engineer (AI Systems, MCP — Remote / Berlin)
-- Product & UX Designer (Design Systems, Product Design — Remote / Berlin)
+2earl has no open roles at present. Future roles will be published on the careers page.
