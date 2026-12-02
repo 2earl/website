@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <title>Hizmetler · 2earl</title>
+    <title>Hizmetler: kimlik, MCP ağ geçidi, Prompt share · 2earl</title>
     <meta
       name="description"
-      content="Tüm 2earl hizmetlerini keşfedin: Hesap ve IdP, Güvenlik Token Hizmeti, MCP Ağ Geçidi, Prompt Share, Emanet, KYC, CLI ve yakında gelecek İK SaaS platformu."
+      content="AB’de barındırılan tek hesapla 2earl hizmetleri: OIDC ve SAML kimlik sağlayıcı, STS, MCP ağ geçidi, Prompt share ve CLI. Emanet, KYC ve İK önizlemede."
     />
     <meta name="theme-color" content="#f7f7f8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#141315" media="(prefers-color-scheme: dark)" />
@@ -22,10 +22,10 @@
     <link rel="alternate" type="text/plain" href="https://2earl.com/llms.txt" title="LLMs.txt" />
     <meta property="og:site_name" content="2earl" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Hizmetler · 2earl" />
+    <meta property="og:title" content="Hizmetler: kimlik, MCP ağ geçidi, Prompt share · 2earl" />
     <meta
       property="og:description"
-      content="Tüm 2earl hizmetlerini keşfedin: Hesap ve IdP, Güvenlik Token Hizmeti, MCP Ağ Geçidi, Prompt Share, Emanet, KYC, CLI ve yakında gelecek İK SaaS platformu."
+      content="AB’de barındırılan tek hesapla 2earl hizmetleri: OIDC ve SAML kimlik sağlayıcı, STS, MCP ağ geçidi, Prompt share ve CLI. Emanet, KYC ve İK önizlemede."
     />
     <meta property="og:url" content="https://2earl.com/tr/services" />
     <meta property="og:locale" content="tr_TR" />
@@ -58,6 +58,7 @@
             "url": "https://2earl.com/",
             "logo": "https://2earl.com/favicon.svg",
             "email": "hello@2earl.com",
+            "founder": { "@type": "Person", "name": "Ferhat Duendar" },
             "sameAs": ["https://github.com/2earl"],
             "knowsAbout": [
               "Artificial Intelligence",
@@ -95,7 +96,7 @@
             "@id": "https://2earl.com/#website",
             "url": "https://2earl.com/",
             "name": "2earl",
-            "description": "Tüm 2earl hizmetlerini keşfedin: Hesap ve IdP, Güvenlik Token Hizmeti, MCP Ağ Geçidi, Prompt Share, Emanet, KYC, CLI ve yakında gelecek İK SaaS platformu.",
+            "description": "2earl: Güven üzerine kurulu, herkes için yapay zekâ çözümleri.",
             "inLanguage": ["en", "tr"],
             "publisher": { "@id": "https://2earl.com/#organization" }
           },
@@ -103,8 +104,8 @@
             "@type": "WebPage",
             "@id": "https://2earl.com/tr/services#webpage",
             "url": "https://2earl.com/tr/services",
-            "name": "Hizmetler · 2earl",
-            "description": "Tüm 2earl hizmetlerini keşfedin: Hesap ve IdP, Güvenlik Token Hizmeti, MCP Ağ Geçidi, Prompt Share, Emanet, KYC, CLI ve yakında gelecek İK SaaS platformu.",
+            "name": "Hizmetler: kimlik, MCP ağ geçidi, Prompt share · 2earl",
+            "description": "AB’de barındırılan tek hesapla 2earl hizmetleri: OIDC ve SAML kimlik sağlayıcı, STS, MCP ağ geçidi, Prompt share ve CLI. Emanet, KYC ve İK önizlemede.",
             "inLanguage": "tr",
             "isPartOf": { "@id": "https://2earl.com/#website" },
             "about": { "@id": "https://2earl.com/#organization" },
@@ -132,52 +133,70 @@
             "name": "2earl Services",
             "itemListElement": [
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 1,
-                "name": "2earl Account, IdP & STS",
-                "applicationCategory": "SecurityApplication",
-                "operatingSystem": "Web",
-                "url": "https://login.2earl.com"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "2earl Account, IdP & STS",
+                  "applicationCategory": "SecurityApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://login.2earl.com"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 2,
-                "name": "2earl MCP Gateway",
-                "applicationCategory": "DeveloperApplication",
-                "operatingSystem": "Web",
-                "url": "https://mcp.2earl.com"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "2earl MCP Gateway",
+                  "applicationCategory": "DeveloperApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://mcp.2earl.com"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 3,
-                "name": "Prompt Share",
-                "applicationCategory": "ProductivityApplication",
-                "operatingSystem": "Web",
-                "url": "https://promptshare.cc"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Prompt Share",
+                  "applicationCategory": "ProductivityApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://promptshare.cc"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 4,
-                "name": "Emanet",
-                "applicationCategory": "BusinessApplication",
-                "operatingSystem": "Web",
-                "url": "https://emanet.dev"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Emanet",
+                  "applicationCategory": "BusinessApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://emanet.dev"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 5,
-                "name": "2earl KYC",
-                "applicationCategory": "BusinessApplication",
-                "operatingSystem": "Web",
-                "url": "https://kyc.2earl.com"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "2earl KYC",
+                  "applicationCategory": "BusinessApplication",
+                  "operatingSystem": "Web",
+                  "url": "https://kyc.2earl.com"
+                }
               },
               {
-                "@type": "SoftwareApplication",
+                "@type": "ListItem",
                 "position": 6,
-                "name": "2earl CLI",
-                "applicationCategory": "DeveloperApplication",
-                "operatingSystem": "macOS, Linux, Windows",
-                "url": "https://github.com/2earl/cli"
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "2earl CLI",
+                  "applicationCategory": "DeveloperApplication",
+                  "operatingSystem": "macOS, Linux, Windows",
+                  "url": "https://github.com/2earl/cli"
+                }
               }
             ]
           }
@@ -269,28 +288,29 @@
             <li class="service service-emanet">
               <div class="service-head">
                 <h3>Emanet</h3>
-                <span class="status status-live">Yayında</span>
+                <span class="status status-soon">Önizleme</span>
               </div>
               <p>
-                Kurumsal emanet, alacaklı portalı ve saha operasyonları platformu — 2earl kurumları,
-                özel roller ve koşullu erişim ile güvence altında.
+                Türkiye’deki bankalar ve varlık yönetim şirketleri için araç geri alım
+                koordinasyonu: alacaklı portalı, merkez konsolu ve saha uygulaması; 2earl kurumları
+                ve rolleriyle. Önizleme aşamasında; henüz müşterilere açık değil.
               </p>
               <div class="service-tags">
-                <span>Kurumsal</span><span>RBAC</span><span>Denetim</span>
+                <span>Türkiye</span><span>RBAC</span><span>Denetim</span>
               </div>
               <a class="service-link" href="https://emanet.dev">emanet.dev’i ziyaret edin</a>
             </li>
             <li class="service service-kyc">
               <div class="service-head">
                 <h3>2earl KYC</h3>
-                <span class="status status-live">Yayında</span>
+                <span class="status status-soon">Önizleme</span>
               </div>
               <p>
-                Türkiye için kimlik doğrulama ve uyumluluk iş akışları; 2earl kurumları, IAM izin
-                denetimleri ve veri saklama politikalarıyla bütünleşik.
+                Türkiye için kimlik doğrulama; 2earl kurumları ve IAM izin denetimleriyle
+                bütünleşik. Önizleme aşamasında; henüz canlı kullanıma açık değil.
               </p>
               <div class="service-tags">
-                <span>Uyumluluk</span><span>KVKK</span><span>IAM</span>
+                <span>Kimlik doğrulama</span><span>Türkiye</span><span>IAM</span>
               </div>
               <a class="service-link" href="https://kyc.2earl.com">kyc.2earl.com’u açın</a>
             </li>
@@ -362,7 +382,7 @@
               <h3>Denetim Akışı ve AB Veri Barındırma</h3>
               <p>
                 İmzalı güvenlik olaylarını SIEM sisteminize gerçek zamanlı aktarın. Tüm hesap
-                verileri GDPR ve KVKK denetimleriyle Cloudflare’in AB bölgesinde saklanır.
+                verileri Cloudflare’in AB bölgesinde saklanır ve GDPR kapsamında işlenir.
               </p>
             </article>
           </div>

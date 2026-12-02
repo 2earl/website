@@ -1,6 +1,6 @@
 # 2earl
 
-> 2earl is an initiative and technology company building practical, trustworthy AI solutions for everyone — grounded in honesty, accountability, and respect for people. Hosted in Cloudflare's EU jurisdiction.
+> 2earl is an initiative, run by Ferhat Duendar in Berlin, building practical, trustworthy AI solutions for everyone — grounded in honesty, accountability, and respect for people. Hosted in Cloudflare's EU jurisdiction.
 
 2earl operates a unified identity, authorization, and AI platform where every service shares one account, one consent model, and strict separation between identity and application data.
 
@@ -13,18 +13,18 @@
 - [MCP Gateway Guide](https://2earl.com/mcp): How to connect Claude, ChatGPT, Cursor, or any MCP client to 2earl tools.
 - [Prompt Share](https://2earl.com/promptshare): Versioned prompt library and cross-assistant working sessions via MCP.
 - [Security](https://2earl.com/security): Technical and organizational security measures, EU data residency, and zero-password architecture.
-- [Privacy Policy](https://2earl.com/privacy): GDPR & KVKK privacy disclosures.
+- [Privacy Policy](https://2earl.com/privacy): How 2earl handles personal data (GDPR).
 - [Terms of Service](https://2earl.com/terms): Terms governing 2earl services.
 - [Data Processing Agreement (DPA)](https://2earl.com/dpa): GDPR Art. 28 data processing terms.
 - [Imprint](https://2earl.com/imprint): Legal notice (Impressum, Berlin, Germany).
 
-## Live Services
+## Services
 
 - **2earl Account, IdP & STS** (https://login.2earl.com): Passkeys, Google & email code sign-in; OAuth 2.1, OIDC, SAML 2.0 IdP & SP; RFC 8693 Security Token Service; Enterprise IAM/RBAC & SCIM 2.0.
 - **MCP Gateway** (https://mcp.2earl.com): Model Context Protocol endpoint with per-scope OAuth consent, DPoP-bound tokens, and zero-PII forwarding.
 - **Prompt Share** (https://promptshare.cc): Shared prompts and conversation state across AI assistants.
-- **Emanet** (https://emanet.dev): Enterprise custody, creditor portal, and field operations platform.
-- **2earl KYC** (https://kyc.2earl.com): Identity verification and compliance workflows for Turkey.
+- **Emanet** (https://emanet.dev — preview, not yet open to customers): Vehicle recovery coordination for banks and asset-management companies in Türkiye.
+- **2earl KYC** (https://kyc.2earl.com — preview, not yet available for production use): Identity verification for Türkiye.
 - **2earl CLI** (https://github.com/2earl/cli): Command-line tool using OAuth 2.1 PKCE and device flow.
 - **2earl HR** (https://hr.2earl.com — in development): Multi-tenant SaaS HR, recruiting, and people operations platform.
 
