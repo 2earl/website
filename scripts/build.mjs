@@ -137,13 +137,9 @@ function footer(locale, page) {
 
 function nav(locale, page) {
   const items = [
-    {
-      href: `${pathOf(locale, 'index')}#services`,
-      label: locale.words.navServices,
-      key: 'services',
-    },
-    { href: pathOf(locale, 'mcp'), label: locale.words.navMcp, key: 'mcp' },
-    { href: pathOf(locale, 'promptshare'), label: locale.words.navPromptshare, key: 'promptshare' },
+    { href: pathOf(locale, 'services'), label: locale.words.navServices, key: 'services' },
+    { href: pathOf(locale, 'careers'), label: locale.words.navCareers, key: 'careers' },
+    { href: pathOf(locale, 'contact'), label: locale.words.navContact, key: 'contact' },
     { href: pathOf(locale, 'security'), label: locale.words.navSecurity, key: 'security' },
   ];
   const links = items

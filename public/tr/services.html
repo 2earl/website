@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Hizmetler · 2earl</title>
+    <meta
+      name="description"
+      content="Tüm 2earl hizmetlerini keşfedin: Hesap ve IdP, Güvenlik Token Hizmeti, MCP Ağ Geçidi, Prompt Share, Emanet, KYC, CLI ve yakında gelecek İK SaaS platformu."
+    />
+    <meta name="theme-color" content="#f7f7f8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141315" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://2earl.com/tr/services" />
+    <link rel="alternate" hreflang="en" href="https://2earl.com/services" />
+    <link rel="alternate" hreflang="tr" href="https://2earl.com/tr/services" />
+    <link rel="alternate" hreflang="x-default" href="https://2earl.com/services" />
+    <meta property="og:site_name" content="2earl" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hizmetler · 2earl" />
+    <meta
+      property="og:description"
+      content="Tüm 2earl hizmetlerini keşfedin: Hesap ve IdP, Güvenlik Token Hizmeti, MCP Ağ Geçidi, Prompt Share, Emanet, KYC, CLI ve yakında gelecek İK SaaS platformu."
+    />
+    <meta property="og:url" content="https://2earl.com/tr/services" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://2earl.com/og-tr.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="2earl: Güven üzerine kurulu, herkes için yapay zekâ çözümleri."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/fonts/readex-pro-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site">
+        <a class="brand" href="/tr"
+          ><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <path fill="#F15A24" d="M0 0 50 50V100L0 50Z" />
+            <path fill="#F7931E" d="M100 0 50 50V100L100 50Z" />
+            <path fill="#ED1C24" d="M0 50 50 100H15A15 15 0 0 1 0 85Z" />
+            <path fill="#FBB03B" d="M100 50V85A15 15 0 0 1 85 100H50Z" /></svg
+          ><span class="brand-name">2earl</span></a
+        >
+        <div class="header-actions">
+          <nav class="site-nav" aria-label="Ana gezinme">
+            <a href="/tr/services" aria-current="page">Hizmetler</a><a href="/tr/careers">Kariyer</a
+            ><a href="/tr/contact">İletişim</a><a href="/tr/security">Güvenlik</a>
+          </nav>
+          <nav class="languages" aria-label="Dil">
+            <a href="/services" hreflang="en" lang="en">English</a
+            ><a href="/tr/services" lang="tr" aria-current="true">Türkçe</a>
+          </nav>
+          <a class="header-action" href="https://login.2earl.com/?lang=tr">Giriş yap</a>
+        </div>
+      </header>
+      <main class="main home">
+        <section class="intro" aria-labelledby="services-page-heading">
+          <h1 id="services-page-heading">Hizmetler</h1>
+          <p class="lede">
+            Her 2earl uygulaması tek bir hesabı, ortak izin onay modelini ve merkezi politika
+            denetimini paylaşır — tamamı Cloudflare’in AB bölgesinde barındırılır.
+          </p>
+        </section>
+
+        <section class="home-section" aria-labelledby="live-services-heading">
+          <h2 id="live-services-heading" class="visually-hidden">Platform hizmetleri</h2>
+          <ul class="services">
+            <li class="service service-account">
+              <div class="service-head">
+                <h3>2earl Hesabı, IdP ve STS</h3>
+                <span class="status status-live">Yayında</span>
+              </div>
+              <p>
+                Geçiş anahtarı, Google ve e-posta kodu ile giriş; OAuth 2.1, OIDC ve SAML 2.0 Kimlik
+                Sağlayıcısı; RFC 8693 Güvenlik Token Hizmeti (OBO ve iş yükü federasyonu) ve izin
+                sınırları içeren tam IAM/RBAC.
+              </p>
+              <div class="service-tags">
+                <span>OIDC</span><span>SAML 2.0</span><span>RFC 8693 STS</span><span>IAM</span>
+              </div>
+              <a class="service-link" href="https://login.2earl.com/?lang=tr"
+                >login.2earl.com’da giriş yapın</a
+              >
+            </li>
+            <li class="service service-gateway">
+              <div class="service-head">
+                <h3>MCP Ağ Geçidi</h3>
+                <span class="status status-live">Yayında</span>
+              </div>
+              <p>
+                Claude, ChatGPT, Cursor veya herhangi bir MCP istemcisini kapsam bazlı OAuth onayı,
+                DPoP-bağlı token’lar ve kişisel veri aktarmayan yönlendirme ile 2earl araçlarına
+                bağlayın.
+              </p>
+              <div class="service-tags">
+                <span>MCP</span><span>OAuth 2.1</span><span>DPoP</span>
+              </div>
+              <a class="service-link" href="/tr/mcp">Asistanınıza nasıl eklersiniz</a>
+            </li>
+            <li class="service service-promptshare">
+              <div class="service-head">
+                <h3>Prompt Share</h3>
+                <span class="status status-live">Yayında</span>
+              </div>
+              <p>
+                Prompt’larınızı ve çalışma oturumlarınızı ekipler ve asistanlar arasında düzenli
+                tutun, paylaşılabilir şablonlar yayımlayın ve MCP üzerinden doğrudan kullanın.
+              </p>
+              <div class="service-tags">
+                <span>Prompt’lar</span><span>Oturumlar</span><span>MCP araçları</span>
+              </div>
+              <a class="service-link" href="/tr/promptshare">Prompt share’i keşfedin</a>
+            </li>
+            <li class="service service-emanet">
+              <div class="service-head">
+                <h3>Emanet</h3>
+                <span class="status status-live">Yayında</span>
+              </div>
+              <p>
+                Kurumsal emanet, alacaklı portalı ve saha operasyonları platformu — 2earl kurumları,
+                özel roller ve koşullu erişim ile güvence altında.
+              </p>
+              <div class="service-tags">
+                <span>Kurumsal</span><span>RBAC</span><span>Denetim</span>
+              </div>
+              <a class="service-link" href="https://emanet.dev">emanet.dev’i ziyaret edin</a>
+            </li>
+            <li class="service service-kyc">
+              <div class="service-head">
+                <h3>2earl KYC</h3>
+                <span class="status status-live">Yayında</span>
+              </div>
+              <p>
+                Türkiye için kimlik doğrulama ve uyumluluk iş akışları; 2earl kurumları, IAM izin
+                denetimleri ve veri saklama politikalarıyla bütünleşik.
+              </p>
+              <div class="service-tags">
+                <span>Uyumluluk</span><span>KVKK</span><span>IAM</span>
+              </div>
+              <a class="service-link" href="https://kyc.2earl.com">kyc.2earl.com’u açın</a>
+            </li>
+            <li class="service service-cli">
+              <div class="service-head">
+                <h3>2earl CLI</h3>
+                <span class="status status-live">Yayında</span>
+              </div>
+              <p>
+                Token’ları, oturumları ve hizmet hesaplarını yönetmek için terminalinizden OAuth 2.1
+                PKCE veya cihaz akışı ile kimlik doğrulayın.
+              </p>
+              <div class="service-tags">
+                <span>PKCE</span><span>Device Flow</span><span>Terminal</span>
+              </div>
+              <a class="service-link" href="https://github.com/2earl/cli"
+                >GitHub’da CLI’ı inceleyin</a
+              >
+            </li>
+            <li class="service service-hr">
+              <div class="service-head">
+                <h3>2earl İK</h3>
+                <span class="status status-soon">Geliştiriliyor</span>
+              </div>
+              <p>
+                İşe alım süreçleri ve insan kaynakları operasyonları için çok kiracılı SaaS — 2earl
+                ve diğer kurumlar için <code>hr.2earl.com</code> adresinde geliştiriliyor.
+              </p>
+              <div class="service-tags">
+                <span>İşe alım</span><span>İK Operasyonları</span><span>SaaS</span>
+              </div>
+              <a class="service-link" href="/tr/careers">Açık rolleri ve planları gör</a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="home-section" id="organizations" aria-labelledby="org-heading">
+          <div class="section-head">
+            <h2 id="org-heading">Kurumlar ve mühendislik ekipleri için</h2>
+            <p class="section-sub">
+              Ek satıcılar eklemeden yerleşik kurumsal kimlik, erişim yönetişimi ve iş yükü
+              federasyonu.
+            </p>
+          </div>
+          <div class="enterprise-grid">
+            <article class="enterprise-card">
+              <h3>Kurumsal SSO ve SCIM 2.0</h3>
+              <p>
+                SAML 2.0 veya OpenID Connect kimlik sağlayıcılarını bağlayın, şirket alan adlarını
+                doğrulayın ve SCIM 2.0 ile kullanıcıları ve grupları otomatik eşitleyin.
+              </p>
+            </article>
+            <article class="enterprise-card">
+              <h3>Ayrıntılı IAM ve RBAC</h3>
+              <p>
+                Özel roller, öznitelik koşulları, açık reddetme politikaları ve izin sınırları
+                tanımlayın. Politika simülatörü ve periyodik erişim incelemeleriyle erişimi
+                denetleyin.
+              </p>
+            </article>
+            <article class="enterprise-card">
+              <h3>Hizmet Hesapları ve STS</h3>
+              <p>
+                GitHub Actions, GitLab CI, Google Cloud veya Kubernetes iş yüklerini
+                <code>private_key_jwt</code> ve RFC 8693 token değişimiyle federe edin.
+              </p>
+            </article>
+            <article class="enterprise-card">
+              <h3>Denetim Akışı ve AB Veri Barındırma</h3>
+              <p>
+                İmzalı güvenlik olaylarını SIEM sisteminize gerçek zamanlı aktarın. Tüm hesap
+                verileri GDPR ve KVKK denetimleriyle Cloudflare’in AB bölgesinde saklanır.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="standards-box" aria-labelledby="standards-heading">
+          <div class="standards-copy">
+            <h2 id="standards-heading">Açık standartlar ve doğrulanabilir güvenlik</h2>
+            <p>
+              Parola saklanmaz, token’lar özetlenmiş olarak tutulur ve kimlik ile uygulama verileri
+              kesin olarak ayrılır. <a href="/tr/security">Hesapları nasıl koruduğumuzu</a> ve
+              <a href="/tr/dpa">veri işleme koşullarımızı</a> okuyun.
+            </p>
+          </div>
+          <ul class="standards-list" aria-label="Desteklenen protokoller">
+            <li>OAuth 2.1</li>
+            <li>OpenID Connect</li>
+            <li>SAML 2.0 IdP &amp; SP</li>
+            <li>RFC 8693 STS</li>
+            <li>DPoP (RFC 9449)</li>
+            <li>PAR (RFC 9126)</li>
+            <li>SCIM 2.0</li>
+            <li>AuthZEN</li>
+            <li>MCP</li>
+          </ul>
+        </section>
+      </main>
+      <footer class="site">
+        <nav aria-label="Site ve hukuki">
+          <a href="/tr/services" aria-current="page">Hizmetler</a><a href="/tr/careers">Kariyer</a
+          ><a href="/tr/contact">İletişim</a><a href="/tr/privacy">Gizlilik politikası</a
+          ><a href="/tr/terms">Kullanım koşulları</a><a href="/tr/dpa">Veri işleme</a
+          ><a href="/tr/imprint">Künye</a><a href="/tr/security">Güvenlik</a>
+        </nav>
+        <p>2earl · Berlin</p>
+      </footer>
+    </div>
+  </body>
+</html>
