@@ -1,0 +1,59 @@
+# 2earl — Complete Platform & Organization Context
+
+Website: https://2earl.com
+Turkish: https://2earl.com/tr
+Identity Provider: https://login.2earl.com
+Operator: Ferhat Duendar, Westfälische Straße 21, 10709 Berlin, Germany
+Contact: hello@2earl.com (general & introductions), legal@2earl.com (legal & security)
+GitHub: https://github.com/2earl
+
+## 1. Mission & Principles
+
+2earl is an initiative building practical AI solutions for everyone. Our work is anchored in three core principles:
+1. **Trust & Stewardship**: Data, access, and commitments are treated as a trust placed in our care — never sold, never exploited, and protected by design.
+2. **Honesty & Keeping Our Word**: Plain terms, clear boundaries, zero dark patterns, and accountability in every partnership.
+3. **AI for Everyone**: Practical AI tools and reliable infrastructure built fairly for individuals, engineering teams, and institutions.
+
+## 2. "Meet Us First" Collaboration Philosophy
+
+2earl welcomes builders, researchers, and people with ideas. Unlike traditional pitch-first forms, 2earl's contact flow (https://2earl.com/contact) asks visitors *not* to send their idea or pitch deck upfront — we believe trust and personal connection come first, and we want to meet people before hearing ideas.
+
+## 3. Live Ecosystem Services (https://2earl.com/services)
+
+- **2earl Account, IdP & STS (https://login.2earl.com)**:
+  - Passwordless authentication (Passkeys/WebAuthn, Google, one-time email codes).
+  - OAuth 2.1, OpenID Connect (OIDC), SAML 2.0 Identity Provider & Service Provider.
+  - RFC 8693 Security Token Service (STS): token attenuation, On-Behalf-Of (OBO) delegation, and workload identity federation (GitHub Actions, GitLab CI, Google Cloud, Kubernetes) via `private_key_jwt`.
+  - Enterprise IAM & RBAC: custom roles, ABAC conditions, explicit deny policies, permission boundaries, policy simulator, access requests, periodic access reviews, and dynamic service registry.
+  - Directory Sync via SCIM 2.0 and real-time signed audit log streaming.
+
+- **MCP Gateway (https://mcp.2earl.com)**:
+  - Connects Claude, ChatGPT, Cursor, and any Model Context Protocol client to 2earl tools (`https://mcp.2earl.com/mcp` or `https://mcp.2earl.com/promptshare`).
+  - Per-scope OAuth 2.1 consent, DPoP (RFC 9449) proof-of-possession, and zero-PII forwarding.
+
+- **Prompt Share (https://promptshare.cc)**:
+  - Reusable parameterized prompts (`{{topic}}`, `{{tone=friendly}}`) with version history and encrypted shared working sessions across AI assistants.
+
+- **Emanet (https://emanet.dev)**:
+  - Enterprise custody, creditor portal, and field operations platform secured by 2earl organizations and IAM.
+
+- **2earl KYC (https://kyc.2earl.com)**:
+  - Identity verification and compliance workflows for Turkey under KVKK and GDPR controls.
+
+- **2earl CLI (https://github.com/2earl/cli)**:
+  - Terminal client using OAuth 2.1 PKCE and RFC 8628 Device Authorization Grant.
+
+- **2earl HR (https://hr.2earl.com — in development)**:
+  - Multi-tenant SaaS HR, recruiting pipeline, onboarding, and people operations platform.
+
+## 4. Security & Data Residency (https://2earl.com/security)
+
+- Stored in Cloudflare D1 and Workers KV within Cloudflare's **EU jurisdiction**.
+- Zero passwords stored; session cookies, tokens, and codes are stored only as hashes; TOTP secrets and session texts are encrypted.
+- TLS 1.2+ with HSTS, strict Content-Security-Policy, and immutable 90-day security audit logs.
+
+## 5. Open Roles (https://2earl.com/careers)
+
+- Founding Full-Stack Engineer (TypeScript, Cloudflare Workers, D1 — Remote / Berlin)
+- Applied AI & MCP Engineer (AI Systems, MCP — Remote / Berlin)
+- Product & UX Designer (Design Systems, Product Design — Remote / Berlin)

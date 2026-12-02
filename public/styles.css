@@ -198,6 +198,16 @@ header.site {
 
 .site-nav a[aria-current='page'] {
   font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--vermilion);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 /* The language switcher: every language in its own name; the current one is plain text. */
@@ -803,6 +813,126 @@ tbody tr:last-child td {
 
 .form-status {
   margin: 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+/* ---- Visual polish: Hero stage, Principle cards, FAQ accordion ----------------------------- */
+
+.hero-stage {
+  position: relative;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 1px solid var(--rule);
+  border-radius: 1rem;
+  background:
+    radial-gradient(
+      90% 120% at 100% 0%,
+      color-mix(in srgb, var(--amber) 11%, transparent) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      70% 100% at 0% 100%,
+      color-mix(in srgb, var(--vermilion) 8%, transparent) 0%,
+      transparent 55%
+    ),
+    var(--surface);
+}
+
+.principle-card {
+  position: relative;
+  border-top-width: 0.25rem;
+  transition:
+    transform 150ms ease,
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.principle-1 {
+  border-top-color: var(--vermilion);
+}
+
+.principle-2 {
+  border-top-color: var(--orange);
+}
+
+.principle-3 {
+  border-top-color: var(--amber);
+}
+
+.principle-card:hover,
+.feature-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--muted);
+  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.14);
+}
+
+.feature-card {
+  transition:
+    transform 150ms ease,
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.principle-num {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-family: var(--display);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--link);
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.faq-item {
+  border: 1px solid var(--rule);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  transition: border-color 120ms ease;
+}
+
+.faq-item:hover {
+  border-color: var(--muted);
+}
+
+.faq-item summary {
+  cursor: pointer;
+  padding: 1rem 1.25rem;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 1.0625rem;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--muted);
+  flex: none;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+  color: var(--fg);
+}
+
+.faq-item p {
+  margin: 0;
+  padding: 0 1.25rem 1.125rem;
   color: var(--muted);
   font-size: 0.9375rem;
 }

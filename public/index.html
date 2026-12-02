@@ -11,10 +11,15 @@
     />
     <meta name="theme-color" content="#f7f7f8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#141315" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
     <link rel="canonical" href="https://2earl.com/" />
     <link rel="alternate" hreflang="en" href="https://2earl.com/" />
     <link rel="alternate" hreflang="tr" href="https://2earl.com/tr" />
     <link rel="alternate" hreflang="x-default" href="https://2earl.com/" />
+    <link rel="alternate" type="text/plain" href="https://2earl.com/llms.txt" title="LLMs.txt" />
     <meta property="og:site_name" content="2earl" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="2earl · AI solutions for everyone, built on trust" />
@@ -49,7 +54,31 @@
             "name": "2earl",
             "url": "https://2earl.com/",
             "logo": "https://2earl.com/favicon.svg",
-            "email": "legal@2earl.com",
+            "email": "hello@2earl.com",
+            "sameAs": ["https://github.com/2earl"],
+            "knowsAbout": [
+              "Artificial Intelligence",
+              "Identity and Access Management",
+              "OAuth 2.1",
+              "OpenID Connect",
+              "SAML 2.0",
+              "Security Token Service",
+              "Model Context Protocol"
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "customer support",
+                "email": "hello@2earl.com",
+                "availableLanguage": ["English", "Turkish", "German"]
+              },
+              {
+                "@type": "ContactPoint",
+                "contactType": "legal",
+                "email": "legal@2earl.com",
+                "availableLanguage": ["English", "German"]
+              }
+            ],
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "Westfälische Straße 21",
@@ -66,6 +95,46 @@
             "description": "2earl is an initiative building practical AI solutions for everyone, grounded in trust, honesty, and accountability. Meet us first, explore open roles, or view our services.",
             "inLanguage": ["en", "tr"],
             "publisher": { "@id": "https://2earl.com/#organization" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://2earl.com/#webpage",
+            "url": "https://2earl.com/",
+            "name": "2earl · AI solutions for everyone, built on trust",
+            "description": "2earl is an initiative building practical AI solutions for everyone, grounded in trust, honesty, and accountability. Meet us first, explore open roles, or view our services.",
+            "inLanguage": "en",
+            "isPartOf": { "@id": "https://2earl.com/#website" },
+            "about": { "@id": "https://2earl.com/#organization" },
+            "dateModified": "2026-12-02"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What does “Meet us first” mean?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We believe trust comes before any pitch. Our contact form asks you not to share your idea upfront — we want to meet you as a person first."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where is data stored and how is it protected?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "All account data is stored in Cloudflare’s EU jurisdiction under GDPR and KVKK controls. Zero passwords are stored and tokens are hashed at rest."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can organizations connect their own SSO and IAM?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. 2earl organizations support SAML 2.0, OIDC, SCIM 2.0 directory sync, fine-grained RBAC/IAM policies, service accounts, and RFC 8693 STS."
+                }
+              }
+            ]
           }
         ]
       }
@@ -95,7 +164,7 @@
         </div>
       </header>
       <main class="main home">
-        <section class="intro" aria-labelledby="hero-heading">
+        <section class="intro hero-stage" aria-labelledby="hero-heading">
           <h1 id="hero-heading" class="hero">AI solutions for everyone, built on trust.</h1>
           <p class="lede">
             2earl is an initiative dedicated to making practical, trustworthy AI solutions
@@ -117,21 +186,24 @@
             </p>
           </div>
           <div class="enterprise-grid">
-            <article class="enterprise-card">
+            <article class="enterprise-card principle-card principle-1">
+              <span class="principle-num" aria-hidden="true">01</span>
               <h3>Trust &amp; Stewardship</h3>
               <p>
                 We treat your data, access, and partnerships as a trust placed in our care — never
                 sold, never exploited, and protected by design.
               </p>
             </article>
-            <article class="enterprise-card">
+            <article class="enterprise-card principle-card principle-2">
+              <span class="principle-num" aria-hidden="true">02</span>
               <h3>Honesty &amp; Keeping Our Word</h3>
               <p>
                 Clear commitments, plain terms, and zero hidden agendas. We say what we mean and
                 stand behind what we build.
               </p>
             </article>
-            <article class="enterprise-card">
+            <article class="enterprise-card principle-card principle-3">
+              <span class="principle-num" aria-hidden="true">03</span>
               <h3>AI for Everyone</h3>
               <p>
                 We build practical AI tools and reliable infrastructure that empower individuals,
@@ -149,7 +221,7 @@
             </p>
           </div>
           <div class="enterprise-grid">
-            <article class="enterprise-card">
+            <article class="enterprise-card feature-card">
               <h3>Have an idea? Let’s meet first.</h3>
               <p>
                 We welcome builders and thinkers with new ideas. We don’t ask to hear your idea or
@@ -159,7 +231,7 @@
                 <a class="service-link" href="/contact">Introduce yourself →</a>
               </p>
             </article>
-            <article class="enterprise-card">
+            <article class="enterprise-card feature-card">
               <h3>Careers &amp; our HR platform</h3>
               <p>
                 We are hiring for core roles and building <strong>hr.2earl.com</strong> — a new HR
@@ -167,6 +239,40 @@
               </p>
               <p class="card-cta"><a class="service-link" href="/careers">View open roles →</a></p>
             </article>
+          </div>
+        </section>
+
+        <section class="home-section" id="faq" aria-labelledby="faq-heading">
+          <div class="section-head">
+            <h2 id="faq-heading">Common questions</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>What does “Meet us first” mean?</summary>
+              <p>
+                We believe trust comes before any pitch. Our
+                <a href="/contact">contact form</a> asks you not to share your idea upfront — we
+                want to meet you as a person first, and explore ideas together once we know each
+                other.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Where is data stored and how is it protected?</summary>
+              <p>
+                All account data is stored in Cloudflare’s EU jurisdiction under GDPR and KVKK
+                controls. Zero passwords are stored and tokens are hashed at rest. Read our
+                <a href="/security">security overview</a>.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Can organizations connect their own SSO and IAM?</summary>
+              <p>
+                Yes. 2earl organizations support SAML 2.0, OIDC, SCIM 2.0 directory sync,
+                fine-grained RBAC/IAM policies, service accounts, and RFC 8693 STS. See all
+                capabilities on
+                <a href="/services">Services</a>.
+              </p>
+            </details>
           </div>
         </section>
 
