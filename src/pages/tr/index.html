@@ -1,62 +1,171 @@
 ---
-title: 2earl · Uygulama izinlerinizi tek hesaptan yönetin
-description: 2earl, hizmetlerini tek bir hesap etrafında kurar: yapay zekâ asistanları dahil, sizin adınıza işlem yapmak isteyen her uygulamaya izin verin ya da izni geri alın.
+title: 2earl · Tek kimlik, yetkilendirme ve yapay zekâ platformu
+description: 2earl; AB’de barındırılan Kimlik Sağlayıcısı (OIDC, SAML 2.0, OAuth 2.1), Güvenlik Token Hizmeti (STS), kurumsal IAM ve yapay zekâ araçlarını tek hesapta birleştirir.
 main: home
-updated: 2026-11-24
+updated: 2026-12-02
 ---
 
-<div class="intro">
-  <h1 class="hero">Sizin adınıza hangi uygulamaların çalışacağına siz karar verin.</h1>
+<section class="intro" aria-labelledby="hero-heading">
+  <h1 id="hero-heading" class="hero">Tek kimlik, yetkilendirme ve yapay zekâ platformu.</h1>
   <p class="lede">
-    2earl, hizmetlerini tek bir hesap etrafında kurar: bir kez giriş yaparsınız, hesabınızı bir
-    geçiş anahtarıyla (passkey) korursunuz ve sizin adınıza işlem yapmak isteyen her uygulamaya izin
-    verir ya da izni geri alırsınız.
+    Geçiş anahtarıyla bir kez giriş yapın, kurumlarınızı ayrıntılı IAM ve kurumsal SSO ile yönetin
+    ve yapay zekâ asistanlarını Model Context Protocol üzerinden bağlayın — tamamı AB’de
+    barındırılır.
   </p>
-</div>
-<ul class="services">
-  <li class="service service-account">
-    <div class="service-head">
-      <h2>2earl hesabı</h2>
-      <span class="status status-live">Yayında</span>
-    </div>
-    <p>
-      Google ile ya da e-postanıza gelen kodla giriş yapın, bir geçiş anahtarı veya doğrulama
-      uygulaması ekleyin, bağlı her uygulamayı görün ve istediğinizin bağlantısını kesin.
-      Verilerinizi istediğiniz zaman indirin ya da silin. Veriler AB’de saklanır.
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="https://login.2earl.com/?lang=tr">2earl hesabını aç</a>
+    <a class="btn btn-secondary" href="/mcp">MCP ağ geçidini bağla</a>
+  </div>
+</section>
+
+<section class="home-section" id="services" aria-labelledby="services-heading">
+  <div class="section-head">
+    <h2 id="services-heading">Hizmetler</h2>
+    <p class="section-sub">
+      Her 2earl uygulaması tek bir hesabı, ortak izin onay modelini ve merkezi politika denetimini
+      paylaşır.
     </p>
-    <a class="service-link" href="https://login.2earl.com/?lang=tr"
-      >login.2earl.com’da giriş yapın</a
-    >
-  </li>
-  <li class="service service-gateway">
-    <div class="service-head">
-      <h2>MCP ağ geçidi</h2>
-      <span class="status status-live">Yayında</span>
-    </div>
-    <p>
-      Claude gibi yapay zekâ asistanlarının Model Context Protocol (MCP) üzerinden 2earl araçlarını
-      sizin için kullanmasını sağlar; yalnızca 2earl hesabınızda onayladığınız erişimle.
+  </div>
+  <ul class="services">
+    <li class="service service-account">
+      <div class="service-head">
+        <h3>2earl Hesabı, IdP ve STS</h3>
+        <span class="status status-live">Yayında</span>
+      </div>
+      <p>
+        Geçiş anahtarı, Google ve e-posta kodu ile giriş; OAuth 2.1, OIDC ve SAML 2.0 Kimlik
+        Sağlayıcısı; RFC 8693 Güvenlik Token Hizmeti (OBO ve iş yükü federasyonu) ve izin sınırları
+        içeren tam IAM/RBAC.
+      </p>
+      <div class="service-tags">
+        <span>OIDC</span><span>SAML 2.0</span><span>RFC 8693 STS</span><span>IAM</span>
+      </div>
+      <a class="service-link" href="https://login.2earl.com/?lang=tr"
+        >login.2earl.com’da giriş yapın</a
+      >
+    </li>
+    <li class="service service-gateway">
+      <div class="service-head">
+        <h3>MCP Ağ Geçidi</h3>
+        <span class="status status-live">Yayında</span>
+      </div>
+      <p>
+        Claude, ChatGPT, Cursor veya herhangi bir MCP istemcisini kapsam bazlı OAuth onayı,
+        DPoP-bağlı token’lar ve kişisel veri aktarmayan yönlendirme ile 2earl araçlarına bağlayın.
+      </p>
+      <div class="service-tags"><span>MCP</span><span>OAuth 2.1</span><span>DPoP</span></div>
+      <a class="service-link" href="/mcp">Asistanınıza nasıl eklersiniz</a>
+    </li>
+    <li class="service service-promptshare">
+      <div class="service-head">
+        <h3>Prompt Share</h3>
+        <span class="status status-live">Yayında</span>
+      </div>
+      <p>
+        Prompt’larınızı ve çalışma oturumlarınızı ekipler ve asistanlar arasında düzenli tutun,
+        paylaşılabilir şablonlar yayımlayın ve MCP üzerinden doğrudan kullanın.
+      </p>
+      <div class="service-tags">
+        <span>Prompt’lar</span><span>Oturumlar</span><span>MCP araçları</span>
+      </div>
+      <a class="service-link" href="/promptshare">Prompt share’i keşfedin</a>
+    </li>
+    <li class="service service-emanet">
+      <div class="service-head">
+        <h3>Emanet</h3>
+        <span class="status status-live">Yayında</span>
+      </div>
+      <p>
+        Kurumsal emanet, alacaklı portalı ve saha operasyonları platformu — 2earl kurumları, özel
+        roller ve koşullu erişim ile güvence altında.
+      </p>
+      <div class="service-tags"><span>Kurumsal</span><span>RBAC</span><span>Denetim</span></div>
+      <a class="service-link" href="https://emanet.dev">emanet.dev’i ziyaret edin</a>
+    </li>
+    <li class="service service-kyc">
+      <div class="service-head">
+        <h3>2earl KYC</h3>
+        <span class="status status-live">Yayında</span>
+      </div>
+      <p>
+        Türkiye için kimlik doğrulama ve uyumluluk iş akışları; 2earl kurumları, IAM izin
+        denetimleri ve veri saklama politikalarıyla bütünleşik.
+      </p>
+      <div class="service-tags"><span>Uyumluluk</span><span>KVKK</span><span>IAM</span></div>
+      <a class="service-link" href="https://kyc.2earl.com">kyc.2earl.com’u açın</a>
+    </li>
+    <li class="service service-cli">
+      <div class="service-head">
+        <h3>2earl CLI</h3>
+        <span class="status status-live">Yayında</span>
+      </div>
+      <p>
+        Token’ları, oturumları ve hizmet hesaplarını yönetmek için terminalinizden OAuth 2.1 PKCE
+        veya cihaz akışı ile kimlik doğrulayın.
+      </p>
+      <div class="service-tags"><span>PKCE</span><span>Device Flow</span><span>Terminal</span></div>
+      <a class="service-link" href="https://github.com/2earl/cli">GitHub’da CLI’ı inceleyin</a>
+    </li>
+  </ul>
+</section>
+
+<section class="home-section" id="organizations" aria-labelledby="org-heading">
+  <div class="section-head">
+    <h2 id="org-heading">Kurumlar ve mühendislik ekipleri için</h2>
+    <p class="section-sub">
+      Ek satıcılar eklemeden yerleşik kurumsal kimlik, erişim yönetişimi ve iş yükü federasyonu.
     </p>
-    <a class="service-link" href="/mcp">Asistanınıza nasıl eklersiniz</a>
-  </li>
-  <li class="service service-promptshare">
-    <div class="service-head">
-      <h2>Prompt share</h2>
-      <span class="status status-live">Yayında</span>
-    </div>
+  </div>
+  <div class="enterprise-grid">
+    <article class="enterprise-card">
+      <h3>Kurumsal SSO ve SCIM 2.0</h3>
+      <p>
+        SAML 2.0 veya OpenID Connect kimlik sağlayıcılarını bağlayın, şirket alan adlarını
+        doğrulayın ve SCIM 2.0 ile kullanıcıları ve grupları otomatik eşitleyin.
+      </p>
+    </article>
+    <article class="enterprise-card">
+      <h3>Ayrıntılı IAM ve RBAC</h3>
+      <p>
+        Özel roller, öznitelik koşulları, açık reddetme politikaları ve izin sınırları tanımlayın.
+        Politika simülatörü ve periyodik erişim incelemeleriyle erişimi denetleyin.
+      </p>
+    </article>
+    <article class="enterprise-card">
+      <h3>Hizmet Hesapları ve STS</h3>
+      <p>
+        GitHub Actions, GitLab CI, Google Cloud veya Kubernetes iş yüklerini
+        <code>private_key_jwt</code> ve RFC 8693 token değişimiyle federe edin.
+      </p>
+    </article>
+    <article class="enterprise-card">
+      <h3>Denetim Akışı ve AB Veri Barındırma</h3>
+      <p>
+        İmzalı güvenlik olaylarını SIEM sisteminize gerçek zamanlı aktarın. Tüm hesap verileri GDPR
+        ve KVKK denetimleriyle Cloudflare’in AB bölgesinde saklanır.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section class="standards-box" aria-labelledby="standards-heading">
+  <div class="standards-copy">
+    <h2 id="standards-heading">Açık standartlar ve doğrulanabilir güvenlik</h2>
     <p>
-      Prompt’larınızı ve çalışma oturumlarınızı tek bir yerde tutun, paylaşmak istediklerinizi
-      yayımlayın ve MCP ağ geçidi üzerinden yapay zekâ asistanınızla kullanın.
+      Parola saklanmaz, token’lar özetlenmiş olarak tutulur ve kimlik ile uygulama verileri kesin
+      olarak ayrılır. <a href="/security">Hesapları nasıl koruduğumuzu</a> ve
+      <a href="/dpa">veri işleme koşullarımızı</a> okuyun.
     </p>
-    <a class="service-link" href="/promptshare">Prompt share neler yapar</a>
-  </li>
-</ul>
-<section class="source" aria-labelledby="org-heading">
-  <h2 id="org-heading">Kurumlar için</h2>
-  <p>
-    Kendi kimlik sağlayıcınızla giriş yapın, kişileri ve grupları dizininizden eşitleyin,
-    şirketinizin yönettiği hesaplar için güvenlik kuralları belirleyin ve denetim kayıtlarını kendi
-    sistemlerinize aktarın.
-    <a href="/security">Onları nasıl koruduğumuzu</a> okuyun.
-  </p>
+  </div>
+  <ul class="standards-list" aria-label="Desteklenen protokoller">
+    <li>OAuth 2.1</li>
+    <li>OpenID Connect</li>
+    <li>SAML 2.0 IdP &amp; SP</li>
+    <li>RFC 8693 STS</li>
+    <li>DPoP (RFC 9449)</li>
+    <li>PAR (RFC 9126)</li>
+    <li>SCIM 2.0</li>
+    <li>AuthZEN</li>
+    <li>MCP</li>
+  </ul>
 </section>
