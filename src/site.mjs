@@ -15,14 +15,20 @@ export const LOCALES = [
     login: 'https://login.2earl.com',
     words: {
       signIn: 'Sign in',
+      navLabel: 'Primary',
+      navServices: 'Services',
+      navMcp: 'MCP',
+      navPromptshare: 'Prompt share',
+      navSecurity: 'Security',
       legal: 'Legal',
       legalNav: 'Legal',
       language: 'Language',
       privacy: 'Privacy policy',
       terms: 'Terms of service',
+      dpa: 'DPA',
       imprint: 'Imprint',
       security: 'Security',
-      ogAlt: '2earl: Decide which apps may act for you. One account for every 2earl service.',
+      ogAlt: '2earl: One identity, authorization, and AI platform.',
     },
   },
   {
@@ -32,15 +38,20 @@ export const LOCALES = [
     login: 'https://login.2earl.com/?lang=tr',
     words: {
       signIn: 'Giriş yap',
+      navLabel: 'Ana gezinme',
+      navServices: 'Hizmetler',
+      navMcp: 'MCP',
+      navPromptshare: 'Prompt share',
+      navSecurity: 'Güvenlik',
       legal: 'Hukuki',
       legalNav: 'Hukuki bilgiler',
       language: 'Dil',
       privacy: 'Gizlilik politikası',
       terms: 'Kullanım koşulları',
+      dpa: 'Veri işleme',
       imprint: 'Künye',
       security: 'Güvenlik',
-      ogAlt:
-        '2earl: Sizin adınıza hangi uygulamaların çalışacağına siz karar verin. Her 2earl hizmeti için tek hesap.',
+      ogAlt: '2earl: Tek kimlik, yetkilendirme ve yapay zekâ platformu.',
     },
   },
 ];
@@ -59,4 +70,4 @@ export const PAGES = [
 ];
 
 /** Pages in the footer, in order. */
-export const FOOTER = ['privacy', 'terms', 'imprint', 'security'];
+export const FOOTER = ['privacy', 'terms', 'dpa', 'imprint', 'security'];

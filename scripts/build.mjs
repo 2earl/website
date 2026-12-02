@@ -135,6 +135,23 @@ function footer(locale, page) {
   ).join('');
 }
 
+function nav(locale, page) {
+  const items = [
+    {
+      href: `${pathOf(locale, 'index')}#services`,
+      label: locale.words.navServices,
+      key: 'services',
+    },
+    { href: pathOf(locale, 'mcp'), label: locale.words.navMcp, key: 'mcp' },
+    { href: pathOf(locale, 'promptshare'), label: locale.words.navPromptshare, key: 'promptshare' },
+    { href: pathOf(locale, 'security'), label: locale.words.navSecurity, key: 'security' },
+  ];
+  const links = items
+    .map((i) => `<a href="${i.href}"${i.key === page ? ' aria-current="page"' : ''}>${i.label}</a>`)
+    .join('');
+  return `<nav class="site-nav" aria-label="${locale.words.navLabel}">${links}</nav>`;
+}
+
 const fill = (template, values) =>
   template.replace(/\{\{(\w+)\}\}/g, (_, key) => {
     if (!(key in values)) throw new Error(`layout: no value for {{${key}}}`);
@@ -167,6 +184,7 @@ for (const page of PAGES) {
       jsonld: jsonLd(locale, page, meta),
       home: pathOf(locale, 'index'),
       section: meta.section ? `<span class="brand-sub">${locale.words[meta.section]}</span>` : '',
+      nav: nav(locale, page),
       languages: languages(locale, page),
       login: locale.login,
       signIn: locale.words.signIn,
