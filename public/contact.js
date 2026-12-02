@@ -2,6 +2,39 @@
   const form = document.getElementById('meet-form');
   if (!(form instanceof HTMLFormElement)) return;
 
+  const isTr = document.documentElement.lang === 'tr';
+  const copy = isTr
+    ? {
+        opening:
+          'E-posta uygulamanız açılıyor. Açılmazsa “Mesajı kopyala”ya tıklayıp hello@2earl.com adresine gönderin.',
+        copied: 'Panoya kopyalandı. Mesajı hello@2earl.com adresine gönderebilirsiniz.',
+        fallback: 'Lütfen doğrudan hello@2earl.com adresine e-posta gönderin.',
+        subjectPrefix: '[2earl] Önce tanışalım',
+        introFallback: 'Tanışma',
+        to: 'Kime',
+        subject: 'Konu',
+        name: 'Ad',
+        email: 'E-posta',
+        location: 'Konum',
+        topic: 'Konu',
+        about: 'Hakkımda',
+      }
+    : {
+        opening:
+          'Opening your email app. If nothing opens, click “Copy message” and send it to hello@2earl.com.',
+        copied: 'Copied to clipboard. Send it to hello@2earl.com.',
+        fallback: 'Please email hello@2earl.com directly.',
+        subjectPrefix: '[2earl] Meet first',
+        introFallback: 'Introduction',
+        to: 'To',
+        subject: 'Subject',
+        name: 'Name',
+        email: 'Email',
+        location: 'Location',
+        topic: 'Topic',
+        about: 'About me',
+      };
+
   const topicEl = document.getElementById('contact-topic');
   const params = new URLSearchParams(window.location.search);
   const topicParam = params.get('topic');
@@ -26,14 +59,14 @@
         : String(data.get('topic') ?? '');
     const intro = String(data.get('intro') ?? '').trim();
 
-    const subject = `[2earl] Meet first — ${name || 'Introduction'}`;
+    const subject = `${copy.subjectPrefix} — ${name || copy.introFallback}`;
     const body = [
-      `Name: ${name}`,
-      `Email: ${email}`,
-      location ? `Location: ${location}` : null,
-      `Topic: ${topic}`,
+      `${copy.name}: ${name}`,
+      `${copy.email}: ${email}`,
+      location ? `${copy.location}: ${location}` : null,
+      `${copy.topic}: ${topic}`,
       '',
-      'About me:',
+      `${copy.about}:`,
       intro,
     ]
       .filter((line) => line !== null)
@@ -45,12 +78,9 @@
   form.addEventListener('submit', (event) => {
     event.preventDefault();
     const { subject, body } = buildDraft();
-    lastDraft = `To: hello@2earl.com\nSubject: ${subject}\n\n${body}`;
+    lastDraft = `${copy.to}: hello@2earl.com\n${copy.subject}: ${subject}\n\n${body}`;
     if (copyBtn instanceof HTMLButtonElement) copyBtn.hidden = false;
-    if (statusEl) {
-      statusEl.textContent =
-        'Opening your email app. If nothing opens, click “Copy message” and send it to hello@2earl.com.';
-    }
+    if (statusEl) statusEl.textContent = copy.opening;
     window.location.href = `mailto:hello@2earl.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 
@@ -58,13 +88,13 @@
     copyBtn.addEventListener('click', async () => {
       if (!lastDraft) {
         const { subject, body } = buildDraft();
-        lastDraft = `To: hello@2earl.com\nSubject: ${subject}\n\n${body}`;
+        lastDraft = `${copy.to}: hello@2earl.com\n${copy.subject}: ${subject}\n\n${body}`;
       }
       try {
         await navigator.clipboard.writeText(lastDraft);
-        if (statusEl) statusEl.textContent = 'Copied to clipboard. Send it to hello@2earl.com.';
+        if (statusEl) statusEl.textContent = copy.copied;
       } catch {
-        if (statusEl) statusEl.textContent = 'Please email hello@2earl.com directly.';
+        if (statusEl) statusEl.textContent = copy.fallback;
       }
     });
   }

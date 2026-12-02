@@ -393,6 +393,7 @@ h1 {
 
 .service:hover {
   transform: translateY(-2px);
+  border-color: var(--muted);
   box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.14);
 }
 
@@ -676,6 +677,20 @@ tbody tr:last-child td {
 }
 
 /* ---- Narrow screens ----------------------------------------------------------------------- */
+
+@media (max-width: 44rem) {
+  .header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .site-nav {
+    order: 3;
+    width: 100%;
+    padding-top: 0.625rem;
+    border-top: 1px solid var(--rule);
+  }
+}
 
 @media (max-width: 30rem) {
   .brand-sub {
