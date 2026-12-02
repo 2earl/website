@@ -1,0 +1,102 @@
+---
+title: Contact · 2earl
+description: Have an idea, want to collaborate, or interested in an open role? Let's meet first.
+main: prose
+updated: 2026-12-02
+---
+
+<h1>Let’s meet first</h1>
+<p class="lede">
+  If you have an idea, want to build together, or are interested in an open role, we’d love to meet
+  you.
+</p>
+
+<div class="notice-box">
+  <p>
+    <strong>Please don’t send your idea or pitch deck here.</strong> We believe trust and mutual
+    understanding come before anything else — we want to meet you as a person first, and hear your
+    ideas when we speak.
+  </p>
+</div>
+
+<form
+  id="meet-form"
+  class="contact-form"
+  action="mailto:hello@2earl.com"
+  method="post"
+  enctype="text/plain"
+>
+  <div class="field-row">
+    <label class="field">
+      <span>Your name</span>
+      <input
+        id="contact-name"
+        name="name"
+        type="text"
+        required
+        maxlength="120"
+        autocomplete="name"
+        placeholder="Full name"
+      />
+    </label>
+    <label class="field">
+      <span>Email address</span>
+      <input
+        id="contact-email"
+        name="email"
+        type="email"
+        required
+        maxlength="254"
+        autocomplete="email"
+        placeholder="you@example.com"
+      />
+    </label>
+  </div>
+
+  <div class="field-row">
+    <label class="field">
+      <span>City / Country</span>
+      <input
+        id="contact-location"
+        name="location"
+        type="text"
+        maxlength="120"
+        placeholder="e.g. Berlin, Germany or Istanbul, Turkey"
+      />
+    </label>
+    <label class="field">
+      <span>What brings you here?</span>
+      <select id="contact-topic" name="topic">
+        <option value="idea">I have an idea / want to collaborate</option>
+        <option value="role">I’m interested in an open role</option>
+        <option value="org">Organization / partnership</option>
+      </select>
+    </label>
+  </div>
+
+  <label class="field">
+    <span>A brief introduction (about you — no idea details needed)</span>
+    <textarea
+      id="contact-intro"
+      name="intro"
+      rows="4"
+      required
+      maxlength="1000"
+      placeholder="Who you are, what you enjoy building or working on, and when you're generally available for a short call."
+    ></textarea>
+  </label>
+
+  <div class="hero-actions">
+    <button class="btn btn-primary" type="submit">Prepare introduction email</button>
+    <button class="btn btn-secondary" type="button" id="copy-intro" hidden>Copy message</button>
+  </div>
+
+  <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+</form>
+
+<p class="meta">
+  Direct email: <a href="mailto:hello@2earl.com">hello@2earl.com</a> · Legal inquiries:
+  <a href="mailto:legal@2earl.com">legal@2earl.com</a>
+</p>
+
+<script src="/contact.js" defer></script>
