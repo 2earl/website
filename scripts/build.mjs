@@ -58,48 +58,224 @@ function localiseLinks(content, locale) {
 }
 
 function jsonLd(locale, page, meta) {
-  if (page !== 'index') return '';
-  const data = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'Organization',
-        '@id': `${ORIGIN}/#organization`,
-        name: '2earl',
-        url: `${ORIGIN}/`,
-        logo: `${ORIGIN}/favicon.svg`,
-        email: 'legal@2earl.com',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Westfälische Straße 21',
-          postalCode: '10709',
-          addressLocality: 'Berlin',
-          addressCountry: 'DE',
+  if (meta.noindex === 'true') return '';
+  const url = `${ORIGIN}${pathOf(locale, page)}`;
+  const homeUrl = `${ORIGIN}${pathOf(locale, 'index')}`;
+  const isTr = locale.code === 'tr';
+
+  const graph = [
+    {
+      '@type': 'Organization',
+      '@id': `${ORIGIN}/#organization`,
+      name: '2earl',
+      url: `${ORIGIN}/`,
+      logo: `${ORIGIN}/favicon.svg`,
+      email: 'hello@2earl.com',
+      sameAs: ['https://github.com/2earl'],
+      knowsAbout: [
+        'Artificial Intelligence',
+        'Identity and Access Management',
+        'OAuth 2.1',
+        'OpenID Connect',
+        'SAML 2.0',
+        'Security Token Service',
+        'Model Context Protocol',
+      ],
+      contactPoint: [
+        {
+          '@type': 'ContactPoint',
+          contactType: 'customer support',
+          email: 'hello@2earl.com',
+          availableLanguage: ['English', 'Turkish', 'German'],
         },
+        {
+          '@type': 'ContactPoint',
+          contactType: 'legal',
+          email: 'legal@2earl.com',
+          availableLanguage: ['English', 'German'],
+        },
+      ],
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Westfälische Straße 21',
+        postalCode: '10709',
+        addressLocality: 'Berlin',
+        addressCountry: 'DE',
       },
-      {
-        '@type': 'WebSite',
-        '@id': `${ORIGIN}/#website`,
-        url: `${ORIGIN}/`,
-        name: '2earl',
-        description: meta.description,
-        inLanguage: LOCALES.map((l) => l.code),
-        publisher: { '@id': `${ORIGIN}/#organization` },
-      },
-    ],
-  };
-  return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${ORIGIN}/#website`,
+      url: `${ORIGIN}/`,
+      name: '2earl',
+      description: meta.description,
+      inLanguage: LOCALES.map((l) => l.code),
+      publisher: { '@id': `${ORIGIN}/#organization` },
+    },
+    {
+      '@type':
+        page === 'contact' ? 'ContactPage' : page === 'careers' ? 'CollectionPage' : 'WebPage',
+      '@id': `${url}#webpage`,
+      url,
+      name: meta.title,
+      description: meta.description,
+      inLanguage: locale.code,
+      isPartOf: { '@id': `${ORIGIN}/#website` },
+      about: { '@id': `${ORIGIN}/#organization` },
+      ...(meta.updated ? { dateModified: meta.updated } : {}),
+    },
+  ];
+
+  if (page !== 'index') {
+    graph.push({
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: '2earl',
+          item: homeUrl,
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: meta.title.split('·')[0].trim(),
+          item: url,
+        },
+      ],
+    });
+  }
+
+  if (page === 'index') {
+    graph.push({
+      '@type': 'FAQPage',
+      mainEntity: isTr
+        ? [
+            {
+              '@type': 'Question',
+              name: '“Önce tanışalım” yaklaşımı ne anlama geliyor?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Güvenin her fikirden önce geldiğine inanıyoruz. İletişim formumuzda fikrinizi veya sunumunuzu istemiyoruz; önce insan olarak tanışmak istiyoruz.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Veriler nerede saklanıyor ve nasıl korunuyor?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Tüm hesap verileri GDPR ve KVKK denetimleriyle Cloudflare’in AB bölgesinde saklanır. Parola tutulmaz; token’lar özetlenmiş olarak saklanır.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Kurumlar kendi SSO ve IAM sistemlerini bağlayabilir mi?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Evet. 2earl kurumları SAML 2.0, OIDC, SCIM 2.0 dizin eşitlemesi, ayrıntılı RBAC/IAM politikaları, hizmet hesapları ve RFC 8693 STS destekler.',
+              },
+            },
+          ]
+        : [
+            {
+              '@type': 'Question',
+              name: 'What does “Meet us first” mean?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'We believe trust comes before any pitch. Our contact form asks you not to share your idea upfront — we want to meet you as a person first.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Where is data stored and how is it protected?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'All account data is stored in Cloudflare’s EU jurisdiction under GDPR and KVKK controls. Zero passwords are stored and tokens are hashed at rest.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can organizations connect their own SSO and IAM?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes. 2earl organizations support SAML 2.0, OIDC, SCIM 2.0 directory sync, fine-grained RBAC/IAM policies, service accounts, and RFC 8693 STS.',
+              },
+            },
+          ],
+    });
+  }
+
+  if (page === 'services') {
+    graph.push({
+      '@type': 'ItemList',
+      name: '2earl Services',
+      itemListElement: [
+        {
+          '@type': 'SoftwareApplication',
+          position: 1,
+          name: '2earl Account, IdP & STS',
+          applicationCategory: 'SecurityApplication',
+          operatingSystem: 'Web',
+          url: 'https://login.2earl.com',
+        },
+        {
+          '@type': 'SoftwareApplication',
+          position: 2,
+          name: '2earl MCP Gateway',
+          applicationCategory: 'DeveloperApplication',
+          operatingSystem: 'Web',
+          url: 'https://mcp.2earl.com',
+        },
+        {
+          '@type': 'SoftwareApplication',
+          position: 3,
+          name: 'Prompt Share',
+          applicationCategory: 'ProductivityApplication',
+          operatingSystem: 'Web',
+          url: 'https://promptshare.cc',
+        },
+        {
+          '@type': 'SoftwareApplication',
+          position: 4,
+          name: 'Emanet',
+          applicationCategory: 'BusinessApplication',
+          operatingSystem: 'Web',
+          url: 'https://emanet.dev',
+        },
+        {
+          '@type': 'SoftwareApplication',
+          position: 5,
+          name: '2earl KYC',
+          applicationCategory: 'BusinessApplication',
+          operatingSystem: 'Web',
+          url: 'https://kyc.2earl.com',
+        },
+        {
+          '@type': 'SoftwareApplication',
+          position: 6,
+          name: '2earl CLI',
+          applicationCategory: 'DeveloperApplication',
+          operatingSystem: 'macOS, Linux, Windows',
+          url: 'https://github.com/2earl/cli',
+        },
+      ],
+    });
+  }
+
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>`;
 }
 
 function seo(locale, page, meta) {
   if (meta.noindex === 'true') return '<meta name="robots" content="noindex" />';
   const url = `${ORIGIN}${pathOf(locale, page)}`;
   const lines = [
+    '<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />',
     `<link rel="canonical" href="${url}" />`,
     ...LOCALES.map(
       (l) => `<link rel="alternate" hreflang="${l.code}" href="${ORIGIN}${pathOf(l, page)}" />`,
     ),
     `<link rel="alternate" hreflang="x-default" href="${ORIGIN}${pathOf(DEFAULT, page)}" />`,
+    `<link rel="alternate" type="text/plain" href="${ORIGIN}/llms.txt" title="LLMs.txt" />`,
     '<meta property="og:site_name" content="2earl" />',
     '<meta property="og:type" content="website" />',
     `<meta property="og:title" content="${escape(meta.title)}" />`,

@@ -11,10 +11,15 @@
     />
     <meta name="theme-color" content="#f7f7f8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#141315" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
     <link rel="canonical" href="https://2earl.com/services" />
     <link rel="alternate" hreflang="en" href="https://2earl.com/services" />
     <link rel="alternate" hreflang="tr" href="https://2earl.com/tr/services" />
     <link rel="alternate" hreflang="x-default" href="https://2earl.com/services" />
+    <link rel="alternate" type="text/plain" href="https://2earl.com/llms.txt" title="LLMs.txt" />
     <meta property="og:site_name" content="2earl" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Services · 2earl" />
@@ -39,6 +44,138 @@
       crossorigin
     />
     <link rel="stylesheet" href="/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://2earl.com/#organization",
+            "name": "2earl",
+            "url": "https://2earl.com/",
+            "logo": "https://2earl.com/favicon.svg",
+            "email": "hello@2earl.com",
+            "sameAs": ["https://github.com/2earl"],
+            "knowsAbout": [
+              "Artificial Intelligence",
+              "Identity and Access Management",
+              "OAuth 2.1",
+              "OpenID Connect",
+              "SAML 2.0",
+              "Security Token Service",
+              "Model Context Protocol"
+            ],
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "customer support",
+                "email": "hello@2earl.com",
+                "availableLanguage": ["English", "Turkish", "German"]
+              },
+              {
+                "@type": "ContactPoint",
+                "contactType": "legal",
+                "email": "legal@2earl.com",
+                "availableLanguage": ["English", "German"]
+              }
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Westfälische Straße 21",
+              "postalCode": "10709",
+              "addressLocality": "Berlin",
+              "addressCountry": "DE"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://2earl.com/#website",
+            "url": "https://2earl.com/",
+            "name": "2earl",
+            "description": "Explore all 2earl services: Account & IdP, Security Token Service, MCP Gateway, Prompt Share, Emanet, KYC, CLI, and upcoming HR SaaS.",
+            "inLanguage": ["en", "tr"],
+            "publisher": { "@id": "https://2earl.com/#organization" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://2earl.com/services#webpage",
+            "url": "https://2earl.com/services",
+            "name": "Services · 2earl",
+            "description": "Explore all 2earl services: Account & IdP, Security Token Service, MCP Gateway, Prompt Share, Emanet, KYC, CLI, and upcoming HR SaaS.",
+            "inLanguage": "en",
+            "isPartOf": { "@id": "https://2earl.com/#website" },
+            "about": { "@id": "https://2earl.com/#organization" },
+            "dateModified": "2026-12-02"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "2earl", "item": "https://2earl.com/" },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://2earl.com/services"
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "name": "2earl Services",
+            "itemListElement": [
+              {
+                "@type": "SoftwareApplication",
+                "position": 1,
+                "name": "2earl Account, IdP & STS",
+                "applicationCategory": "SecurityApplication",
+                "operatingSystem": "Web",
+                "url": "https://login.2earl.com"
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 2,
+                "name": "2earl MCP Gateway",
+                "applicationCategory": "DeveloperApplication",
+                "operatingSystem": "Web",
+                "url": "https://mcp.2earl.com"
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 3,
+                "name": "Prompt Share",
+                "applicationCategory": "ProductivityApplication",
+                "operatingSystem": "Web",
+                "url": "https://promptshare.cc"
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 4,
+                "name": "Emanet",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web",
+                "url": "https://emanet.dev"
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 5,
+                "name": "2earl KYC",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web",
+                "url": "https://kyc.2earl.com"
+              },
+              {
+                "@type": "SoftwareApplication",
+                "position": 6,
+                "name": "2earl CLI",
+                "applicationCategory": "DeveloperApplication",
+                "operatingSystem": "macOS, Linux, Windows",
+                "url": "https://github.com/2earl/cli"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div class="page">
