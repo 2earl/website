@@ -70,7 +70,7 @@ function jsonLd(locale, page, meta) {
       name: '2earl',
       url: `${ORIGIN}/`,
       logo: `${ORIGIN}/favicon.svg`,
-      email: 'hello@2earl.com',
+      email: 'information@2earl.com',
       founder: { '@type': 'Person', name: 'Ferhat Duendar' },
       sameAs: ['https://github.com/2earl'],
       knowsAbout: [
@@ -86,7 +86,7 @@ function jsonLd(locale, page, meta) {
         {
           '@type': 'ContactPoint',
           contactType: 'customer support',
-          email: 'hello@2earl.com',
+          email: 'information@2earl.com',
           availableLanguage: ['English', 'Turkish', 'German'],
         },
         {

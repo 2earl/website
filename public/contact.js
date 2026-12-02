@@ -6,9 +6,9 @@
   const copy = isTr
     ? {
         opening:
-          'E-posta uygulamanız açılıyor. Açılmazsa “Mesajı kopyala”ya tıklayıp hello@2earl.com adresine gönderin.',
-        copied: 'Panoya kopyalandı. Mesajı hello@2earl.com adresine gönderebilirsiniz.',
-        fallback: 'Lütfen doğrudan hello@2earl.com adresine e-posta gönderin.',
+          'E-posta uygulamanız açılıyor. Açılmazsa “Mesajı kopyala”ya tıklayıp information@2earl.com adresine gönderin.',
+        copied: 'Panoya kopyalandı. Mesajı information@2earl.com adresine gönderebilirsiniz.',
+        fallback: 'Lütfen doğrudan information@2earl.com adresine e-posta gönderin.',
         subjectPrefix: '[2earl] Önce tanışalım',
         introFallback: 'Tanışma',
         to: 'Kime',
@@ -21,9 +21,9 @@
       }
     : {
         opening:
-          'Opening your email app. If nothing opens, click “Copy message” and send it to hello@2earl.com.',
-        copied: 'Copied to clipboard. Send it to hello@2earl.com.',
-        fallback: 'Please email hello@2earl.com directly.',
+          'Opening your email app. If nothing opens, click “Copy message” and send it to information@2earl.com.',
+        copied: 'Copied to clipboard. Send it to information@2earl.com.',
+        fallback: 'Please email information@2earl.com directly.',
         subjectPrefix: '[2earl] Meet first',
         introFallback: 'Introduction',
         to: 'To',
@@ -78,17 +78,17 @@
   form.addEventListener('submit', (event) => {
     event.preventDefault();
     const { subject, body } = buildDraft();
-    lastDraft = `${copy.to}: hello@2earl.com\n${copy.subject}: ${subject}\n\n${body}`;
+    lastDraft = `${copy.to}: information@2earl.com\n${copy.subject}: ${subject}\n\n${body}`;
     if (copyBtn instanceof HTMLButtonElement) copyBtn.hidden = false;
     if (statusEl) statusEl.textContent = copy.opening;
-    window.location.href = `mailto:hello@2earl.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:information@2earl.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 
   if (copyBtn instanceof HTMLButtonElement) {
     copyBtn.addEventListener('click', async () => {
       if (!lastDraft) {
         const { subject, body } = buildDraft();
-        lastDraft = `${copy.to}: hello@2earl.com\n${copy.subject}: ${subject}\n\n${body}`;
+        lastDraft = `${copy.to}: information@2earl.com\n${copy.subject}: ${subject}\n\n${body}`;
       }
       try {
         await navigator.clipboard.writeText(lastDraft);

@@ -6,10 +6,10 @@
 
 ## Core Pages
 
-- [Home](https://2earl.com/): Mission, core principles (Trust & Stewardship, Honesty & Keeping Our Word, AI for Everyone), collaboration ("Meet us first"), and careers overview.
+- [Home](https://2earl.com/): Mission, core principles (Trust & Stewardship, Honesty & Keeping Our Word, AI for Everyone), and collaboration ("Meet us first").
 - [Services](https://2earl.com/services): Directory of 2earl services, enterprise IAM/SSO/STS capabilities, and supported open standards.
-- [Careers](https://2earl.com/careers): Open roles at 2earl and overview of the upcoming SaaS HR platform (hr.2earl.com).
-- [Contact / Meet Us First](https://2earl.com/contact): Personal introduction form for people with ideas, collaborators, and candidates.
+- [Careers](https://2earl.com/careers): No open roles at present; overview of the upcoming SaaS HR platform (hr.2earl.com).
+- [Contact / Meet Us First](https://2earl.com/contact): Personal introduction form for people with ideas and collaborators.
 - [MCP Gateway Guide](https://2earl.com/mcp): How to connect Claude, ChatGPT, Cursor, or any MCP client to 2earl tools.
 - [Prompt Share](https://2earl.com/promptshare): Versioned prompt library and cross-assistant working sessions via MCP.
 - [Security](https://2earl.com/security): Technical and organizational security measures, EU data residency, and zero-password architecture.
