@@ -109,7 +109,7 @@
             "inLanguage": "tr",
             "isPartOf": { "@id": "https://2earl.com/#website" },
             "about": { "@id": "https://2earl.com/#organization" },
-            "dateModified": "2026-12-17"
+            "dateModified": "2026-12-18"
           },
           {
             "@type": "BreadcrumbList",
@@ -157,7 +157,7 @@
       </header>
       <main class="main prose">
         <h1>Gizlilik politikası</h1>
-        <p class="meta">Son güncelleme: 17 Aralık 2026</p>
+        <p class="meta">Son güncelleme: 18 Aralık 2026</p>
         <p class="meta">
           Bu metin İngilizce aslının çevirisidir. Aralarında bir fark olursa
           <a href="https://2earl.com/privacy" hreflang="en">İngilizce metin</a> esas alınır.
@@ -209,10 +209,32 @@
             meşru menfaatimiz vardır.
           </li>
           <li>
-            2earl.com <strong>çerez kullanmaz</strong>; analiz, takip ya da üçüncü taraf betikleri
-            kullanmaz. Tek betik, iletişim sayfasındaki kendi betiğimizdir (aşağıda).
+            2earl.com <strong>çerez kullanmaz</strong>; reklam yoktur ve kişiler takip edilmez.
+            İletişim sayfasında kendi betiğimiz vardır (aşağıda).
           </li>
         </ul>
+
+        <h3 id="measurement">Sayfa yüklemelerinin ölçülmesi</h3>
+        <p>
+          Sayfaların ne sıklıkta açıldığını ve ne kadar hızlı yüklendiğini görmek için
+          <strong>Cloudflare Web Analytics</strong> kullanırız. Avrupa Ekonomik Alanı, Birleşik
+          Krallık ve İsviçre’den gelen ziyaretçiler için kapalıdır: Cloudflare ülkeyi IP adresinden
+          belirler ve betiği onların sayfalarına eklemez.
+        </p>
+        <p>
+          Diğer ziyaretçiler için Cloudflare, giriş sayfaları dahil web sitelerimizdeki sayfalara
+          kendi küçük betiğini ekleyebilir. Bu betik Cloudflare’a sayfanın adresini (“?” işaretinden
+          sonrası olmadan), oraya getiren sayfayı ve yükleme sürelerini gönderir. Cloudflare
+          istekten ülkeyi ve tarayıcı, işletim sistemi ve cihaz türünü ekler. Betik çerez kullanmaz,
+          tarayıcınızda hiçbir şey saklamaz ve sizi yeniden tanımaz. Cloudflare IP adresinizi bu
+          verilerle birlikte saklamaz; biz yalnızca toplamları, en çok 6 ay süreyle görürüz.
+        </p>
+        <p>
+          <strong>Hukuki dayanak:</strong> GDPR madde 6(1)(f). Hızlı yüklenen ve çalışan sayfalarda
+          meşru menfaatimiz vardır. İtiraz edebilirsiniz (<a href="#rights">9. bölüm</a>);
+          static.cloudflareinsights.com’dan gelen betikleri engellemek de ölçümü durdurur ve hiçbir
+          şeyi bozmaz.
+        </p>
 
         <h3 id="contact">Bize yazmak</h3>
         <p>
@@ -342,8 +364,10 @@
         <p>
           Botları uzak tutmak için barındırma sağlayıcımız Cloudflare bu sayfalarda tarayıcınızda
           kısa bir denetim çalıştırabilir ve formlar Cloudflare’ın captcha’sını (Turnstile)
-          gösterebilir. Cloudflare bu durumda IP adresinizi ve tarayıcınızın teknik ayrıntılarını
-          bizim adımıza işler.
+          gösterebilir. Cloudflare, denetimi geçtiğinizi hatırlayan bir çerez
+          (<code>cf_clearance</code>) yerleştirebilir; bu koruma için kesinlikle gereklidir.
+          Cloudflare bu durumda IP adresinizi ve tarayıcınızın teknik ayrıntılarını bizim adımıza
+          işler.
         </p>
         <p>
           <strong>Hukuki dayanak:</strong> GDPR madde 6(1)(f). Hesapları otomatik saldırılara karşı
@@ -662,7 +686,8 @@
               <li><strong>2earl kullanıcıları:</strong> 2earl hesabıyla giriş yapmış herkes.</li>
               <li>
                 <strong>Web’deki herkes:</strong> hesabı olmayanlar da dahil herkes. Arama motorları
-                onları listeleyebilir ve başka hizmetler kopyalarını saklayabilir.
+                onları listeleyebilir, yapay zekâ hizmetleri onları okuyup eğitim için kullanabilir
+                (robots.txt dosyamız buna izin verir) ve başka hizmetler kopyalarını saklayabilir.
               </li>
             </ul>
             Onları istediğiniz zaman yeniden özel yapabilirsiniz. Diğer kullanıcıların yaptığı
@@ -729,13 +754,35 @@
           6(1)(c) (yasa dışı içerik bildirimlerini almak, işlemek ve kararlarımızı açıklamak
           zorundayız); kullanım koşullarımızı uygulamak ve mesajları yanıtlamak için madde 6(1)(f).
         </p>
+        <h3 id="ai-check">Herkese açık prompt’ların ve becerilerin yapay zekâyla denetlenmesi</h3>
+        <p>
+          Herkese açık yaptığınız prompt’ları ve becerileri, Anthropic’in yapay zekâ modeli Claude’a
+          içerik kurallarımıza göre denetletebiliriz. Bunun için Anthropic’e başlığı, açıklamayı,
+          etiketleri ve metni göndeririz; adınızı, takma adınızı, e-posta adresinizi ya da hesap
+          kimliğinizi göndermeyiz. Özel prompt’lar ve beceriler ile paylaşılan oturumlar
+          gönderilmez. Claude yalnızca kurallara aykırı olabilecek şeyleri gösterir; ne olacağına
+          bir insan karar verir.
+        </p>
+        <p>
+          Sonucu kısa bir gerekçe ve ilgili bölümlerle birlikte saklarız. Anthropic metni
+          modellerini eğitmek için kullanmaz. Metni 30 gün içinde siler; kendi sistemleri metnin
+          Anthropic’in kullanım politikasına aykırı olduğunu saptarsa daha uzun saklar.
+        </p>
+        <p>
+          <strong>Hukuki dayanak:</strong> GDPR madde 6(1)(f). Başkalarına gösterilenlerde yasa dışı
+          ve zararlı içeriği bulmakta meşru menfaatimiz vardır. İtiraz edebilirsiniz (<a
+            href="#rights"
+            >9. bölüm</a
+          >).
+        </p>
         <h3>promptshare.cc’deki çerezler</h3>
         <p>
           promptshare.cc yalnızca kesinlikle gerekli çerezleri kullanır: oturumunuzu açık tutmak,
           girişi güvenceye almak ve seçtiğiniz dili hatırlamak. Bunlar rıza gerektirmez (§ 25(2) No.
-          2 TDDDG). Analiz ya da takip yoktur. Tek betik bize aittir: tarayıcınızda kullandığınız
-          bir yapay zekâ aracısının orada görebildiğiniz sayfaları okumasını sağlar; ne bize ne de
-          başkasına bir şey gönderir.
+          2 TDDDG). Reklam yoktur ve kişiler takip edilmez; sayfa yüklemelerinin nasıl ölçüldüğü
+          <a href="#measurement">2. bölümdedir</a>. Sitede kendi betiğimiz vardır: Kopyala’ya
+          bastığınızda metni kopyalar ve tarayıcınızda kullandığınız bir yapay zekâ aracısının orada
+          görebildiğiniz sayfaları okumasını sağlar. Başka kimseye bir şey göndermez.
         </p>
 
         <h2 id="apps">6. Bağladığınız uygulamalar ve asistanlar</h2>
@@ -789,7 +836,14 @@
             dışında olabilir. ABD’ye aktarımlar AB–ABD Veri Gizliliği Çerçevesi’ne ve AB Standart
             Sözleşme Maddeleri’ne dayanır. Cloudflare Email Service e-postalarımızı da (giriş
             kodları, güvenlik e-postaları ve Prompt Share’in bildirim yanıtları) teslim eder; bu
-            nedenle teslim etmek için alıcının adresini ve e-postanın içeriğini işler.
+            nedenle teslim etmek için alıcının adresini ve e-postanın içeriğini işler. Sayfa
+            yüklemelerini de bizim için ölçer (<a href="#measurement">2. bölüm</a>).
+          </li>
+          <li>
+            <strong>Anthropic</strong> (ABD), bu denetimi kullandığımızda (<a href="#ai-check"
+              >5. bölüm</a
+            >) herkese açık prompt’ları ve becerileri veri işleyen olarak, AB Standart Sözleşme
+            Maddeleri’ni içeren veri işleme ekine göre bizim için denetler.
           </li>
           <li>
             <strong>Google</strong> girişi sağlar. Google, Google hesap verilerinizi bağımsız bir
@@ -935,6 +989,20 @@
                   Konu kapandıktan yaklaşık 6 ay sonrasına kadar. Bizimle çalışmak hakkındaki
                   mesajlar: kararımızı size bildirmemizden 6 ay sonrasına kadar; daha uzun
                   saklamamızı kabul etmediyseniz ya da birlikte çalışmaya başlamadıysak.
+                </td>
+              </tr>
+              <tr>
+                <td>Sayfa yükleme ölçümleri</td>
+                <td>Toplamlar en çok 6 ay, Cloudflare’da</td>
+              </tr>
+              <tr>
+                <td>
+                  Prompt Share: herkese açık prompt’ların ve becerilerin yapay zekâyla denetim
+                  sonuçları
+                </td>
+                <td>
+                  Bir şey bulunmadıysa 90 gün, aksi halde yaklaşık 6 ay ya da prompt’u veya beceriyi
+                  silene kadar. Anthropic’te: 30 gün, kullanım politikası ihlal edildiyse daha uzun
                 </td>
               </tr>
               <tr>

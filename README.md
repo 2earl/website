@@ -4,8 +4,7 @@ The public site at [2earl.com](https://2earl.com): start page, privacy policy, t
 imprint for all 2earl services, including the 2earl account at
 [login.2earl.com](https://github.com/2earl/login).
 
-Static files only (`public/`), served by Cloudflare Workers static assets. No cookies, no analytics, no
-third-party scripts; the only script is `contact.js` on the contact page. The pages are built from `src/` in every language (English at `/`, Turkish at
+Static files only (`public/`), served by Cloudflare Workers static assets. No cookies; the only script of ours is `contact.js` on the contact page. Cloudflare Web Analytics is on for the zone, excluding visitors from the EEA, UK and Switzerland (privacy policy §2); the CSP here blocks its script. The pages are built from `src/` in every language (English at `/`, Turkish at
 `/tr/`); 2earl.com is the only 2earl site meant to be found by search engines.
 
 ## Development
