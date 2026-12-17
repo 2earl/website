@@ -109,7 +109,7 @@
             "inLanguage": "tr",
             "isPartOf": { "@id": "https://2earl.com/#website" },
             "about": { "@id": "https://2earl.com/#organization" },
-            "dateModified": "2026-12-05"
+            "dateModified": "2026-12-17"
           },
           {
             "@type": "BreadcrumbList",
@@ -157,7 +157,7 @@
       </header>
       <main class="main prose">
         <h1>Gizlilik politikası</h1>
-        <p class="meta">Son güncelleme: 5 Aralık 2026</p>
+        <p class="meta">Son güncelleme: 17 Aralık 2026</p>
         <p class="meta">
           Bu metin İngilizce aslının çevirisidir. Aralarında bir fark olursa
           <a href="https://2earl.com/privacy" hreflang="en">İngilizce metin</a> esas alınır.
@@ -238,8 +238,8 @@
 
         <h3>Giriş yapmak</h3>
         <p>
-          Google hesabınızla, size e-postayla gönderdiğimiz bir kodla ya da hesabınıza eklediğiniz
-          bir geçiş anahtarıyla (passkey) giriş yaparsınız.
+          Google hesabınızla, size e-postayla gönderdiğimiz bir kodla, seçtiğiniz bir parolayla ya
+          da hesabınıza eklediğiniz bir geçiş anahtarıyla (passkey) giriş yaparsınız.
         </p>
         <ul>
           <li>
@@ -262,6 +262,14 @@
             onu geçiş anahtarını eklediğinizde sakladığımız açık anahtarla doğrularız. Bir geçiş
             anahtarıyla giriş sürerken (en fazla 5 dakika) tarayıcınız için rastgele bir doğrulama
             değeri saklarız.
+          </li>
+          <li>
+            <strong>Parola:</strong> bir parola seçerseniz parolanın kendisini asla saklamayız;
+            yalnızca tuzlanmış özetini, ne zaman belirlendiğini, en son ne zaman kullanıldığını ve
+            kaç yanlış deneme yapıldığını saklarız. Parolayı seçtiğinizde, sızdırılmış parolaların
+            herkese açık bir listesinde olup olmadığını denetleriz: parolanın bir özetinin ilk beş
+            karakterini Have I Been Pwned hizmetine göndeririz; hizmet bunlardan parolayı da kim
+            olduğunuzu da anlayamaz.
           </li>
         </ul>
         <p>
@@ -286,6 +294,14 @@
             herhangi birinin oturumunu kapatabilirsiniz.
           </li>
           <li>
+            Giriş yaptığınız tarayıcılar: o tarayıcıda bir çerezde tutulan rastgele bir kimlik (biz
+            yalnızca özetini saklarız), genel bir cihaz adı, kısaltılmış bir IP adresi ve ilk ve son
+            giriş zamanı. Bunları size yeni bir tarayıcıdan yapılan girişi bildirmek ve isterseniz
+            ikinci doğrulama adımınız için bir tarayıcıyı hatırlamak amacıyla kullanırız. Onları
+            hesabınızda görebilir ve unutturabilirsiniz.
+          </li>
+          <li>Kaydolurken kabul ettiğiniz koşullar ve kabul zamanı.</li>
+          <li>
             Bağladığınız uygulamalar: sizin adınıza işlem yapmasına izin verdiğiniz uygulamalar,
             hangi izinlerle ve ne zamandan beri. Erişim token’ları yalnızca özet olarak saklanır.
           </li>
@@ -303,10 +319,11 @@
         <h3>Güvenlik e-postaları</h3>
         <p>
           Bilmeniz gereken bir şey değiştiğinde hesabınızın adresine e-posta göndeririz: bir giriş
-          yolu ya da ikinci doğrulama adımı eklendiğinde veya kaldırıldığında, kurtarma kodları
-          yenilendiğinde, bir uygulama ilk kez bağlandığında, tek sahibi hesabını sildiği için bir
-          kurumun sahibi olduğunuzda ya da hesap silindiğinde. Bu e-postalar reklam içermez ve
-          kapatılamaz, çünkü başka birinin hesabınızı değiştirdiğini bu sayede fark edersiniz.
+          yolu ya da ikinci doğrulama adımı eklendiğinde veya kaldırıldığında, parolanız
+          değiştiğinde, daha önce kullanmadığınız bir tarayıcıdan giriş yapıldığında, kurtarma
+          kodları yenilendiğinde, bir uygulama ilk kez bağlandığında, tek sahibi hesabını sildiği
+          için bir kurumun sahibi olduğunuzda ya da hesap silindiğinde. Bu e-postalar reklam içermez
+          ve kapatılamaz, çünkü başka birinin hesabınızı değiştirdiğini bu sayede fark edersiniz.
         </p>
         <p>
           <strong>Hukuki dayanak:</strong> İstediğiniz giriş kodları için GDPR madde 6(1)(b);
@@ -317,9 +334,20 @@
         <p>
           login.2earl.com yalnızca istediğiniz hizmet için kesinlikle gerekli çerezleri kullanır:
           oturumunuzu açık tutmak, giriş sürecini güvenceye almak (bir e-posta kodunu onu isteyen
-          tarayıcıya bağlamak dahil), hangi uygulamaları onayladığınızı ve seçtiğiniz dili
-          hatırlamak. Bunlar rıza gerektirmez (§ 25(2) No. 2 TDDDG). Reklam ya da analiz çerezi
+          tarayıcıya bağlamak dahil), daha önce giriş yaptığınız bir tarayıcıyı tanımak (yenileri
+          size bildirmek için, yaklaşık 400 gün), hangi uygulamaları onayladığınızı ve seçtiğiniz
+          dili hatırlamak. Bunlar rıza gerektirmez (§ 25(2) No. 2 TDDDG). Reklam ya da analiz çerezi
           yoktur.
+        </p>
+        <p>
+          Botları uzak tutmak için barındırma sağlayıcımız Cloudflare bu sayfalarda tarayıcınızda
+          kısa bir denetim çalıştırabilir ve formlar Cloudflare’ın captcha’sını (Turnstile)
+          gösterebilir. Cloudflare bu durumda IP adresinizi ve tarayıcınızın teknik ayrıntılarını
+          bizim adımıza işler.
+        </p>
+        <p>
+          <strong>Hukuki dayanak:</strong> GDPR madde 6(1)(f). Hesapları otomatik saldırılara karşı
+          korumakta meşru menfaatimiz vardır.
         </p>
 
         <h3>Güvenlik kaydı</h3>
@@ -569,22 +597,23 @@
 
         <h2 id="promptshare">5. Prompt Share (promptshare.cc)</h2>
         <p>
-          Prompt Share, prompt’larınızı ve paylaşılan oturumlarınızı saklar; böylece onları herhangi
-          bir asistandan ya da davet ettiğiniz kişilerle kullanabilirsiniz. Onu web sitesinde ya da
-          MCP ağ geçidi üzerinden kullanırsınız.
+          Prompt Share, prompt’larınızı, becerilerinizi (bir asistanın yükleyebildiği talimatlar) ve
+          paylaşılan oturumlarınızı saklar; böylece onları herhangi bir asistandan ya da davet
+          ettiğiniz kişilerle kullanabilirsiniz. Onu web sitesinde, MCP ağ geçidi üzerinden ya da
+          API’siyle kendi programlarınızdan kullanırsınız.
         </p>
         <h3>Neleri saklıyoruz</h3>
         <ul>
           <li>
-            <strong>Prompt’larınız:</strong> başlık, açıklama, metin, etiketler, hangi asistanlar
-            için oldukları, özel mi herkese açık mı oldukları ve ne zaman oluşturulup
-            değiştirildikleri. Bir prompt’u değiştirdiğinizde, yerine geçtiği metin daha eski bir
-            sürüm olarak saklanır (her prompt için en yeni 10 sürüm), böylece geri dönebilirsiniz.
-            Eski sürümleri yalnızca siz görebilirsiniz.
+            <strong>Prompt’larınız ve becerileriniz:</strong> başlık ya da ad, açıklama, metin,
+            etiketler, bir prompt’un hangi asistanlar için olduğu, onları kimin görebildiği ve ne
+            zaman oluşturulup değiştirildikleri. Birini değiştirdiğinizde, yerine geçtiği metin daha
+            eski bir sürüm olarak saklanır (her biri için en yeni 10 sürüm), böylece geri
+            dönebilirsiniz. Eski sürümleri yalnızca siz görebilirsiniz.
           </li>
           <li>
-            Bir tane seçerseniz <strong>takma adınız:</strong> diğer 2earl kullanıcılarının herkese
-            açık prompt’larınızda ve paylaşılan oturumlarda gördüğü ad.
+            Bir tane seçerseniz <strong>takma adınız:</strong> herkese açık prompt’larınızda ve
+            becerilerinizde ve paylaşılan oturumlarda gösterilen ad.
           </li>
           <li>
             <strong>Paylaşılan oturumlar:</strong> başlıkları, üyeleri ve rolleri, sizin ya da
@@ -606,6 +635,11 @@
             doğrulandığı (işletmecinin moderasyon görünümü için).
           </li>
           <li>
+            Kendi programlarınız için oluşturursanız <strong>API anahtarları:</strong> verdiğiniz
+            ad, izinleri, ilk karakterleri ve ne zaman oluşturulduğu, ne zaman sona ereceği ve en
+            son ne zaman kullanıldığı. Anahtarın kendisi yalnızca özet olarak saklanır.
+          </li>
+          <li>
             İşlemlerin (örneğin “prompt oluşturuldu”) bir <strong>güvenlik kaydı</strong>; metinleri
             asla.
           </li>
@@ -616,31 +650,40 @@
         </p>
         <h3>Kim neyi görebilir</h3>
         <ul>
-          <li>Özel prompt’lar: yalnızca siz ve onları paylaştığınız kişiler.</li>
+          <li>Özel prompt’lar ve beceriler: yalnızca siz ve onları paylaştığınız kişiler.</li>
           <li>
-            Sizinle paylaşılan prompt’lar: siz, yazarı ve onları paylaştığı diğer kişiler. Yazarın
-            e-posta adresini asla değil, takma adını görürsünüz.
+            Sizinle paylaşılan prompt’lar ve beceriler: siz, yazarı ve onları paylaştığı diğer
+            kişiler. Yazarın e-posta adresini asla değil, takma adını görürsünüz.
           </li>
           <li>
-            Herkese açık prompt’lar: giriş yapmış her 2earl kullanıcısı, takma adınızla birlikte.
-            Yaptıkları kopyalar onlara aittir ve siz prompt’unuzu özel yaptığınızda ya da
-            sildiğinizde kalır.
+            Takma adınızla birlikte herkese açık yaptığınız prompt’lar ve beceriler. Bir önizlemeden
+            sonra onları kimin göreceğini siz seçersiniz:
+            <ul>
+              <li><strong>2earl kullanıcıları:</strong> 2earl hesabıyla giriş yapmış herkes.</li>
+              <li>
+                <strong>Web’deki herkes:</strong> hesabı olmayanlar da dahil herkes. Arama motorları
+                onları listeleyebilir ve başka hizmetler kopyalarını saklayabilir.
+              </li>
+            </ul>
+            Onları istediğiniz zaman yeniden özel yapabilirsiniz. Diğer kullanıcıların yaptığı
+            kopyalar onlara aittir ve kalır; arama motorlarının bir sayfayı unutması da zaman
+            alabilir.
           </li>
           <li>
             Paylaşılan oturumlar: üyeleri. Davet ettiğiniz kişiler her kaydı okuyabilir ve
             asistanları onları yükleyebilir.
           </li>
         </ul>
-        <h3>Bir prompt’u biriyle paylaşmak</h3>
+        <h3>Bir prompt’u ya da beceriyi biriyle paylaşmak</h3>
         <p>
-          Özel bir prompt’u, o kişinin e-posta adresini yazarak paylaşabilirsiniz. Prompt Share,
-          login.2earl.com’a o adresi hangi 2earl hesabının kullandığını sorar; login yalnızca o
-          hesabın dahili kimliğiyle yanıt verir. Yazdığınız adresi (yalnızca size gösterilir) ve ait
-          olduğu hesabı saklarız. Adresi hiçbir hesap kullanmıyorsa bunu size söyleriz; bu da
-          paylaşmanın, bir adresin 2earl hesabı olup olmadığını gösterdiği anlamına gelir. Bunu
-          sınırlamak için, hesabı olmayan birkaç adresten sonra paylaşma bir süre durdurulur; bu
-          denemelerin kaydını bir gün tutarız. Prompt Share kişiye e-posta göndermez; kişi prompt’u
-          “Sizinle paylaşılanlar” altında bulur.
+          Özel bir prompt’u ya da beceriyi, o kişinin e-posta adresini yazarak paylaşabilirsiniz.
+          Prompt Share, login.2earl.com’a o adresi hangi 2earl hesabının kullandığını sorar; login
+          yalnızca o hesabın dahili kimliğiyle yanıt verir. Yazdığınız adresi (yalnızca size
+          gösterilir) ve ait olduğu hesabı saklarız. Adresi hiçbir hesap kullanmıyorsa bunu size
+          söyleriz; bu da paylaşmanın, bir adresin 2earl hesabı olup olmadığını gösterdiği anlamına
+          gelir. Bunu sınırlamak için, hesabı olmayan birkaç adresten sonra paylaşma bir süre
+          durdurulur; bu denemelerin kaydını bir gün tutarız. Prompt Share kişiye e-posta göndermez;
+          kişi paylaşılanı “Sizinle paylaşılanlar” altında bulur.
         </p>
         <p>
           <strong>Hukuki dayanak:</strong> İstediğiniz paylaşım için GDPR madde 6(1)(b); adresi
@@ -648,20 +691,20 @@
           sağlarken birilerinin çok sayıda adresi denetlemesini önlemekteki meşru menfaatimiz).
         </p>
         <p>
-          Lütfen başkalarının görebileceği prompt’lara veya oturumlara sağlık bilgileri, başka
-          insanların kişisel verilerini ya da parolalar ve anahtarlar koymayın. Prompt Share, başka
-          üyeleri olan oturumlarda anahtara veya parolaya benzeyen kayıtları reddeder.
+          Lütfen başkalarının görebileceği prompt’lara, becerilere veya oturumlara sağlık bilgileri,
+          başka insanların kişisel verilerini ya da parolalar ve anahtarlar koymayın. Prompt Share,
+          başka üyeleri olan oturumlarda anahtara veya parolaya benzeyen kayıtları reddeder.
         </p>
         <h3>Sağlık ve diğer hassas bilgiler</h3>
         <p>
-          Kendi prompt’larınız ve oturumlarınız, kaydetmeyi seçerseniz sağlık bilgileri ya da diğer
-          özel nitelikli kişisel veriler (GDPR madde 9) içerebilir. promptshare.cc’ye ilk
-          girişinizden sonra, bu tür bilgileri saklamamıza açıkça rıza gösterip göstermediğinizi bir
-          kez sorarız. Hayır demek hizmette hiçbir şeyi değiştirmez, ama o zaman lütfen bu tür
-          bilgileri kaydetmeyin. Yanıtınızı, metnin sürümünü ve yanıtı ne zaman verdiğinizi
-          kaydederiz. Rızanızı Prompt Share hesap sayfanızdan istediğiniz zaman geri alabilirsiniz;
-          geri almak daha önce saklananları etkilemez, bu nedenle artık saklamamızı istemediğiniz
-          içerikleri silin.
+          Kendi prompt’larınız, becerileriniz ve oturumlarınız, kaydetmeyi seçerseniz sağlık
+          bilgileri ya da diğer özel nitelikli kişisel veriler (GDPR madde 9) içerebilir.
+          promptshare.cc’ye ilk girişinizden sonra, bu tür bilgileri saklamamıza açıkça rıza
+          gösterip göstermediğinizi bir kez sorarız. Hayır demek hizmette hiçbir şeyi değiştirmez,
+          ama o zaman lütfen bu tür bilgileri kaydetmeyin. Yanıtınızı, metnin sürümünü ve yanıtı ne
+          zaman verdiğinizi kaydederiz. Rızanızı Prompt Share hesap sayfanızdan istediğiniz zaman
+          geri alabilirsiniz; geri almak daha önce saklananları etkilemez, bu nedenle artık
+          saklamamızı istemediğiniz içerikleri silin.
         </p>
         <p>
           <strong>Hukuki dayanak:</strong> Bu tür bilgiler için GDPR madde 9(2)(a) (açık rıza); rıza
@@ -690,7 +733,9 @@
         <p>
           promptshare.cc yalnızca kesinlikle gerekli çerezleri kullanır: oturumunuzu açık tutmak,
           girişi güvenceye almak ve seçtiğiniz dili hatırlamak. Bunlar rıza gerektirmez (§ 25(2) No.
-          2 TDDDG). Betik, analiz ya da takip yoktur.
+          2 TDDDG). Analiz ya da takip yoktur. Tek betik bize aittir: tarayıcınızda kullandığınız
+          bir yapay zekâ aracısının orada görebildiğiniz sayfaları okumasını sağlar; ne bize ne de
+          başkasına bir şey gönderir.
         </p>
 
         <h2 id="apps">6. Bağladığınız uygulamalar ve asistanlar</h2>
@@ -778,6 +823,17 @@
                 <td>Çıkış yapana kadar ya da 12 saat kullanılmayınca, en fazla 7 gün</td>
               </tr>
               <tr>
+                <td>Parola (özet olarak)</td>
+                <td>Değiştirene, kaldırana ya da hesabınızı silene kadar</td>
+              </tr>
+              <tr>
+                <td>Giriş yaptığınız tarayıcılar</td>
+                <td>
+                  Unutturana kadar, yaklaşık 400 gün giriş yapılmayınca ya da hesabınızı silene
+                  kadar
+                </td>
+              </tr>
+              <tr>
                 <td>Uygulama bağlantıları</td>
                 <td>Geri alana kadar ya da 7 gün kullanılmayınca, en fazla 90 gün</td>
               </tr>
@@ -845,24 +901,30 @@
                 <td>Notları ya da hesabınızı silene kadar</td>
               </tr>
               <tr>
-                <td>Prompt Share: prompt’lar, takma ad, oturumlar ve kayıtlar</td>
+                <td>Prompt Share: prompt’lar, beceriler, takma ad, oturumlar ve kayıtlar</td>
                 <td>
                   Siz ya da hesabınız silinene kadar. Başkalarının oturumlarına yazdığınız kayıtlar
                   hesabınızla birlikte silinir.
                 </td>
               </tr>
               <tr>
-                <td>Prompt Share: bir prompt’un eski sürümleri</td>
-                <td>Prompt başına en yeni 10 sürüm, prompt’u ya da hesabınızı silene kadar</td>
+                <td>Prompt Share: bir prompt’un ya da becerinin eski sürümleri</td>
+                <td>Her biri için en yeni 10 sürüm, onu ya da hesabınızı silene kadar</td>
+              </tr>
+              <tr>
+                <td>Prompt Share: API anahtarları</td>
+                <td>
+                  İptal edene ya da süreleri dolana (en fazla 1 yıl) veya hesabınızı silene kadar
+                </td>
               </tr>
               <tr>
                 <td>Prompt Share: davet bağlantıları</td>
                 <td>7 gün ya da kullanılana veya geri alınana kadar</td>
               </tr>
               <tr>
-                <td>Prompt Share: biriyle paylaşılan prompt’lar</td>
+                <td>Prompt Share: biriyle paylaşılan prompt’lar ve beceriler</td>
                 <td>
-                  Yazar paylaşmayı bırakana, kişi onu listesinden kaldırana ya da prompt veya
+                  Yazar paylaşmayı bırakana, kişi onu listesinden kaldırana ya da paylaşılan veya
                   hesaplardan biri silinene kadar. Hesabı olmayan adreslerle yapılan denemeler: 1
                   gün
                 </td>
