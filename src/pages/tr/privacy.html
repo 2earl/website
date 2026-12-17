@@ -581,8 +581,10 @@ updated: 2026-12-18
   Herkese açık yaptığınız prompt’ları ve becerileri, Anthropic’in yapay zekâ modeli Claude’a içerik
   kurallarımıza göre denetletebiliriz. Bunun için Anthropic’e başlığı, açıklamayı, etiketleri ve
   metni göndeririz; adınızı, takma adınızı, e-posta adresinizi ya da hesap kimliğinizi göndermeyiz.
-  Özel prompt’lar ve beceriler ile paylaşılan oturumlar gönderilmez. Claude yalnızca kurallara
-  aykırı olabilecek şeyleri gösterir; ne olacağına bir insan karar verir.
+  Özel prompt’lar ve beceriler ile paylaşılan oturumlar gönderilmez. Claude bir içeriğin kurallara
+  aykırı olduğundan eminse onu hemen engelleyebiliriz; artık yalnızca siz açabilirsiniz. Gerekçeyi
+  size bildiririz, bir insan engeli inceler ve itiraz edebilirsiniz. Claude emin değilse içeriği
+  yalnızca işaret eder ve bir insan karar verir.
 </p>
 <p>
   Sonucu kısa bir gerekçe ve ilgili bölümlerle birlikte saklarız. Anthropic metni modellerini
@@ -866,7 +868,9 @@ updated: 2026-12-18
 <h2 id="other">10. Diğer bilgiler</h2>
 <ul>
   <li>
-    Otomatik karar verme ya da profil oluşturma kullanmayız. Moderasyon kararlarını bir insan verir.
+    Profil oluşturma kullanmayız. Otomatik verilen tek karar, içerik kurallarını açıkça çiğneyen
+    herkese açık bir prompt’un ya da becerinin engellenmesidir (<a href="#ai-check">5. bölüm</a>);
+    her engeli bir insan inceler. Diğer tüm moderasyon kararlarını bir insan verir.
   </li>
   <li>Veri vermek isteğe bağlıdır, ancak giriş yapmadan 2earl hesabını kullanamazsınız.</li>
   <li>
