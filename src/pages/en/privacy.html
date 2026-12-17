@@ -3,11 +3,11 @@ title: Privacy policy · 2earl
 description: How 2earl handles personal data on 2earl.com, login.2earl.com, mcp.2earl.com and promptshare.cc.
 main: prose
 section: legal
-updated: 2026-12-05
+updated: 2026-12-17
 ---
 
 <h1>Privacy policy</h1>
-<p class="meta">Last updated: 5 December 2026</p>
+<p class="meta">Last updated: 17 December 2026</p>
 <nav class="toc" aria-labelledby="toc-heading">
   <h2 id="toc-heading">On this page</h2>
   <ol>
@@ -384,20 +384,25 @@ updated: 2026-12-05
 
 <h2 id="promptshare">5. Prompt Share (promptshare.cc)</h2>
 <p>
-  Prompt Share keeps your prompts and shared sessions, so you can use them from any assistant or
-  with people you invite. You use it on the website or through the MCP gateway.
+  Prompt Share keeps your prompts, skills and shared sessions, so you can use them from any
+  assistant or with people you invite. You use it on the website, through the MCP gateway, or from
+  your own scripts through its API.
 </p>
 <h3>What we store</h3>
 <ul>
   <li>
-    <strong>Your prompts:</strong> title, description, text, tags, the assistants they are for,
-    whether they are private or public, and when they were created and changed. When you change a
-    prompt, what it replaced is kept as an earlier version (the newest 10 per prompt), so you can go
-    back. Only you can see earlier versions.
+    <strong>Your prompts:</strong> title, description, text, tags, the assistants they are for, who
+    can see them, and when they were created and changed. When you change a prompt, what it replaced
+    is kept as an earlier version (the newest 10 per prompt), so you can go back. Only you can see
+    earlier versions.
   </li>
   <li>
-    <strong>Your handle,</strong> if you choose one: the name other 2earl users see on your public
-    prompts and in shared sessions.
+    <strong>Your skills</strong> (instructions you write for AI agents): name, description, text,
+    tags, who can see them, when they were created and changed, and earlier versions as for prompts.
+  </li>
+  <li>
+    <strong>Your handle,</strong> if you choose one: the name others see on your public prompts and
+    skills and in shared sessions.
   </li>
   <li>
     <strong>Shared sessions:</strong> their title, members and roles, the entries you or your
@@ -413,6 +418,11 @@ updated: 2026-12-05
     them.
   </li>
   <li>
+    <strong>API tokens,</strong> if you create any: the name you give them, their permissions, first
+    characters, and when they were created, expire and were last used. The token itself is stored
+    only in hashed form.
+  </li>
+  <li>
     <strong>Website sessions:</strong> a random identifier stored only in hashed form, when you
     signed in, and when your second factor was last verified (for the operator’s moderation view).
   </li>
@@ -423,29 +433,38 @@ updated: 2026-12-05
 <p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR. This data is the service you use.</p>
 <h3>Who can see what</h3>
 <ul>
-  <li>Private prompts: only you, and the people you share them with.</li>
+  <li>Private prompts and skills: only you, and the people you share them with.</li>
   <li>
-    Prompts shared with you: you, the author, and the others they shared them with. You see the
-    author’s handle, never their email address.
+    Prompts and skills shared with you: you, the author, and the others they shared them with. You
+    see the author’s handle, never their email address.
   </li>
   <li>
-    Public prompts: every signed-in 2earl user, with your handle. Copies they make are theirs and
-    stay when you make yours private or delete it.
+    Prompts and skills you publish for 2earl users: every signed-in 2earl user, with your handle.
+  </li>
+  <li>
+    Prompts and skills you publish for anyone on the web: everyone, worldwide and without signing
+    in, with your handle. Search engines and AI services can find, index and keep them. If you make
+    one private or delete it, we stop showing it, but we can’t remove copies that search engines or
+    others keep.
+  </li>
+  <li>
+    Copies other 2earl users make of what you publish are theirs and stay when you make yours
+    private or delete it.
   </li>
   <li>
     Shared sessions: their members. People you invite can read every entry, and their assistants can
     load them.
   </li>
 </ul>
-<h3>Sharing a prompt with someone</h3>
+<h3>Sharing a prompt or skill with someone</h3>
 <p>
-  You can share a private prompt with someone by typing their email address. Prompt Share asks
-  login.2earl.com which 2earl account uses that address; login answers with that account’s internal
-  ID only. We store the address you typed, shown only to you, and the account it belongs to. If no
-  account uses the address, we tell you so, which means sharing shows whether an address has a 2earl
-  account. To limit this, after several addresses without an account sharing is paused for a while;
-  we keep a note of those tries for a day. Prompt Share does not email the person; they find the
-  prompt under “Shared with you”.
+  You can share a private prompt or skill with someone by typing their email address. Prompt Share
+  asks login.2earl.com which 2earl account uses that address; login answers with that account’s
+  internal ID only. We store the address you typed, shown only to you, and the account it belongs
+  to. If no account uses the address, we tell you so, which means sharing shows whether an address
+  has a 2earl account. To limit this, after several addresses without an account sharing is paused
+  for a while; we keep a note of those tries for a day. Prompt Share does not email the person; they
+  find it under “Shared with you”.
 </p>
 <p>
   <strong>Legal basis:</strong> Art. 6(1)(b) GDPR for sharing, which you ask for; Art. 6(1)(f) for
@@ -454,13 +473,13 @@ updated: 2026-12-05
 </p>
 <p>
   Please don’t put health information, other people’s personal data or passwords and keys into
-  prompts or sessions others can see. Prompt Share refuses entries that look like keys or passwords
-  in sessions with other members.
+  prompts, skills or sessions others can see. Prompt Share refuses entries that look like keys or
+  passwords in sessions with other members.
 </p>
 <h3>Health and other sensitive information</h3>
 <p>
-  Your own prompts and sessions may contain health information or other special categories of
-  personal data (Art. 9 GDPR), if you choose to save them. After your first sign-in on
+  Your own prompts, skills and sessions may contain health information or other special categories
+  of personal data (Art. 9 GDPR), if you choose to save them. After your first sign-in on
   promptshare.cc we ask once whether you explicitly consent to us storing such information. Saying
   no changes nothing about the service, but then please don’t save it. We record your answer, the
   version of the wording, and when you gave it. You can withdraw your consent at any time on your
@@ -491,16 +510,18 @@ updated: 2026-12-05
 <h3>Cookies on promptshare.cc</h3>
 <p>
   promptshare.cc uses only strictly necessary cookies: keeping you signed in, securing the sign-in
-  and remembering the language you chose. These do not require consent (§ 25(2) No. 2 TDDDG). There
-  are no scripts, analytics or tracking.
+  and remembering the language you chose. These do not require consent (§ 25(2) No. 2 TDDDG). The
+  only script is our own: it copies text when you press Copy and lets an AI agent in your browser
+  read your own pages if you use one. There is no analytics or tracking, and the pages load nothing
+  from third-party sites.
 </p>
 
 <h2 id="apps">6. Apps and assistants you connect</h2>
 <p>
   When you approve an app, it receives an access token for the permissions you approved and an
   internal user ID. It does not receive your email address or name from us. The one exception within
-  2earl: Prompt Share can ask which account uses an address someone typed to share a prompt with
-  you, and gets only the account’s ID. You can disconnect an app at any time in your account.
+  2earl: Prompt Share can ask which account uses an address someone typed to share a prompt or skill
+  with you, and gets only the account’s ID. You can disconnect an app at any time in your account.
 </p>
 <h3>Sign in with 2earl</h3>
 <p>
@@ -529,9 +550,9 @@ updated: 2026-12-05
   time in your account.
 </p>
 <p>
-  When an AI assistant uses Prompt Share for you, the prompts and session entries it reads are sent
-  to that assistant, and so to its provider (for example Anthropic for Claude). The provider is
-  responsible for that processing under its own privacy policy.
+  When an AI assistant uses Prompt Share for you, the prompts, skills and session entries it reads
+  are sent to that assistant, and so to its provider (for example Anthropic for Claude). The
+  provider is responsible for that processing under its own privacy policy.
 </p>
 
 <h2 id="recipients">7. Service providers and transfers</h2>
@@ -641,25 +662,29 @@ updated: 2026-12-05
         <td>Until you delete the notes or your account</td>
       </tr>
       <tr>
-        <td>Prompt Share: prompts, handle, sessions and entries</td>
+        <td>Prompt Share: prompts, skills, handle, sessions and entries</td>
         <td>
           Until you delete them or your account. Entries you wrote in other people’s sessions are
           deleted with your account.
         </td>
       </tr>
       <tr>
-        <td>Prompt Share: earlier versions of a prompt</td>
-        <td>The newest 10 per prompt, until you delete the prompt or your account</td>
+        <td>Prompt Share: earlier versions of a prompt or skill</td>
+        <td>The newest 10 of each, until you delete the prompt or skill, or your account</td>
+      </tr>
+      <tr>
+        <td>Prompt Share: API tokens</td>
+        <td>Until you revoke them, they expire (365 days at most) or you delete your account</td>
       </tr>
       <tr>
         <td>Prompt Share: invitation links</td>
         <td>7 days, or until used or revoked</td>
       </tr>
       <tr>
-        <td>Prompt Share: prompts shared with someone</td>
+        <td>Prompt Share: prompts and skills shared with someone</td>
         <td>
-          Until the author stops sharing, the person removes it from their list, or the prompt or
-          either account is deleted. Tries with addresses that have no account: 1 day
+          Until the author stops sharing, the person removes it from their list, or the prompt, the
+          skill or either account is deleted. Tries with addresses that have no account: 1 day
         </td>
       </tr>
       <tr>
