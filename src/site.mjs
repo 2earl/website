@@ -72,6 +72,8 @@ export const PAGES = [
   'promptshare',
   'privacy',
   'terms',
+  // Earlier terms, for accounts they still apply to; linked from /terms.
+  'terms-2026-11-14',
   'imprint',
   'security',
   'dpa',
