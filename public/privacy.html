@@ -721,8 +721,10 @@
           We can have the prompts and skills you make public checked against our content rules by
           Claude, an AI model from Anthropic. For that we send Anthropic the title, description,
           tags and text, without your name, handle, email address or account ID. Private prompts and
-          skills and shared sessions are not sent. Claude only points out what may break the rules;
-          a person decides what happens.
+          skills and shared sessions are not sent. If Claude is sure that an item breaks the rules,
+          we may block it at once, so that only you can open it; you get the reasons, a person
+          reviews it, and you can contest it. If it is not sure, it only points the item out, and a
+          person decides.
         </p>
         <p>
           We keep the result with a short reason and the passages concerned. Anthropic doesn’t use
@@ -1021,7 +1023,9 @@
         <h2 id="other">10. Other information</h2>
         <ul>
           <li>
-            We do not use automated decision-making or profiling. Moderation decisions are made by a
+            We do not use profiling. The only decision made automatically is blocking a public
+            prompt or skill that clearly breaks the content rules (<a href="#ai-check">section 5</a
+            >); a person reviews every such block. All other moderation decisions are made by a
             person.
           </li>
           <li>
