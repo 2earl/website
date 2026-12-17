@@ -106,7 +106,7 @@
             "inLanguage": "en",
             "isPartOf": { "@id": "https://2earl.com/#website" },
             "about": { "@id": "https://2earl.com/#organization" },
-            "dateModified": "2026-12-05"
+            "dateModified": "2026-12-17"
           },
           {
             "@type": "BreadcrumbList",
@@ -149,7 +149,7 @@
       </header>
       <main class="main prose">
         <h1>Privacy policy</h1>
-        <p class="meta">Last updated: 5 December 2026</p>
+        <p class="meta">Last updated: 17 December 2026</p>
         <nav class="toc" aria-labelledby="toc-heading">
           <h2 id="toc-heading">On this page</h2>
           <ol>
@@ -225,8 +225,8 @@
 
         <h3>Signing in</h3>
         <p>
-          You sign in with your Google account, with a code we email to you, or with a passkey you
-          added to your account.
+          You sign in with your Google account, with a code we email to you, with a password you
+          chose, or with a passkey you added to your account.
         </p>
         <ul>
           <li>
@@ -248,6 +248,13 @@
             never leaves your device; we only receive a signature and check it against the public
             key we stored when you added the passkey. While a passkey sign-in is in progress (at
             most 5 minutes) we keep a random challenge for your browser.
+          </li>
+          <li>
+            <strong>Password:</strong> if you choose one, we store only a salted hash of it, never
+            the password, with when it was set and last used and how many wrong tries there were.
+            When you choose it, we check that it isn’t in a public list of leaked passwords: we send
+            the first five characters of a hash of it to the service Have I Been Pwned, which can’t
+            tell the password or who you are from them.
           </li>
         </ul>
         <p>
@@ -271,6 +278,14 @@
             can see your signed-in devices in your account and sign any of them out.
           </li>
           <li>
+            Browsers you signed in from: a random identifier kept in a cookie in that browser (we
+            store only a hash of it), a general device name, a shortened IP address, and the first
+            and last sign-in. We use them to tell you about a sign-in from a new browser and, if you
+            ask for it, to remember a browser for your second factor. You can see and forget them in
+            your account.
+          </li>
+          <li>The terms you accepted when you signed up, and when.</li>
+          <li>
             Apps you connect: which apps you have allowed to act for you, with which permissions and
             since when. Access tokens are stored only in hashed form.
           </li>
@@ -287,11 +302,11 @@
         <h3>Security emails</h3>
         <p>
           We email your account’s address when something changes that you should know about: a way
-          to sign in or a second factor is added or removed, recovery codes are replaced, an app is
-          connected for the first time, you become an organization’s owner because its only owner
-          deleted their account, or the account is deleted. These emails contain no advertising and
-          cannot be turned off, because they are how you notice that someone else changed your
-          account.
+          to sign in or a second factor is added or removed, your password changes, someone signs in
+          from a browser you haven’t used before, recovery codes are replaced, an app is connected
+          for the first time, you become an organization’s owner because its only owner deleted
+          their account, or the account is deleted. These emails contain no advertising and cannot
+          be turned off, because they are how you notice that someone else changed your account.
         </p>
         <p>
           <strong>Legal basis:</strong> Art. 6(1)(b) GDPR for the sign-in codes you ask for; Art.
@@ -302,9 +317,19 @@
         <p>
           login.2earl.com uses only cookies that are strictly necessary for the service you request:
           keeping you signed in, securing the sign-in process (including tying an email code to the
-          browser that asked for it), and remembering which apps you have approved and the language
-          you chose. These do not require consent (§ 25(2) No. 2 TDDDG). There are no advertising or
-          analytics cookies.
+          browser that asked for it), recognising a browser you signed in from before (for about 400
+          days, to warn you about new ones), and remembering which apps you have approved and the
+          language you chose. These do not require consent (§ 25(2) No. 2 TDDDG). There are no
+          advertising or analytics cookies.
+        </p>
+        <p>
+          To keep bots out, our hosting provider Cloudflare may run a short check in your browser on
+          these pages, and forms may show Cloudflare’s captcha (Turnstile). Cloudflare then
+          processes your IP address and technical details of your browser for us.
+        </p>
+        <p>
+          <strong>Legal basis:</strong> Art. 6(1)(f) GDPR. We have a legitimate interest in
+          protecting accounts against automated attacks.
         </p>
 
         <h3>Security log</h3>
@@ -544,20 +569,21 @@
 
         <h2 id="promptshare">5. Prompt Share (promptshare.cc)</h2>
         <p>
-          Prompt Share keeps your prompts and shared sessions, so you can use them from any
-          assistant or with people you invite. You use it on the website or through the MCP gateway.
+          Prompt Share keeps your prompts, skills (instructions an assistant can load) and shared
+          sessions, so you can use them from any assistant or with people you invite. You use it on
+          the website, through the MCP gateway, or from your own programs through its API.
         </p>
         <h3>What we store</h3>
         <ul>
           <li>
-            <strong>Your prompts:</strong> title, description, text, tags, the assistants they are
-            for, whether they are private or public, and when they were created and changed. When
-            you change a prompt, what it replaced is kept as an earlier version (the newest 10 per
-            prompt), so you can go back. Only you can see earlier versions.
+            <strong>Your prompts and skills:</strong> title or name, description, text, tags, the
+            assistants a prompt is for, who can see them, and when they were created and changed.
+            When you change one, what it replaced is kept as an earlier version (the newest 10 of
+            each), so you can go back. Only you can see earlier versions.
           </li>
           <li>
-            <strong>Your handle,</strong> if you choose one: the name other 2earl users see on your
-            public prompts and in shared sessions.
+            <strong>Your handle,</strong> if you choose one: the name shown on your public prompts
+            and skills and in shared sessions.
           </li>
           <li>
             <strong>Shared sessions:</strong> their title, members and roles, the entries you or
@@ -578,6 +604,11 @@
             moderation view).
           </li>
           <li>
+            <strong>API tokens,</strong> if you make any for your own programs: the name you give
+            one, its permissions, its first characters, and when it was made, expires and was last
+            used. The token itself is stored only in hashed form.
+          </li>
+          <li>
             A <strong>security log</strong> of actions (for example “prompt created”), never their
             text.
           </li>
@@ -585,29 +616,38 @@
         <p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR. This data is the service you use.</p>
         <h3>Who can see what</h3>
         <ul>
-          <li>Private prompts: only you, and the people you share them with.</li>
+          <li>Private prompts and skills: only you, and the people you share them with.</li>
           <li>
-            Prompts shared with you: you, the author, and the others they shared them with. You see
-            the author’s handle, never their email address.
+            Prompts and skills shared with you: you, the author, and the others they shared them
+            with. You see the author’s handle, never their email address.
           </li>
           <li>
-            Public prompts: every signed-in 2earl user, with your handle. Copies they make are
-            theirs and stay when you make yours private or delete it.
+            Prompts and skills you make public, with your handle. You choose, after a preview, who
+            sees them:
+            <ul>
+              <li><strong>2earl users:</strong> everyone signed in with a 2earl account.</li>
+              <li>
+                <strong>Anyone on the web:</strong> everyone, also without an account. Search
+                engines may list them and other services may keep copies.
+              </li>
+            </ul>
+            You can make them private again at any time. Copies other users made are theirs and
+            stay, and search engines can take a while to forget a page.
           </li>
           <li>
             Shared sessions: their members. People you invite can read every entry, and their
             assistants can load them.
           </li>
         </ul>
-        <h3>Sharing a prompt with someone</h3>
+        <h3>Sharing a prompt or skill with someone</h3>
         <p>
-          You can share a private prompt with someone by typing their email address. Prompt Share
-          asks login.2earl.com which 2earl account uses that address; login answers with that
+          You can share a private prompt or skill with someone by typing their email address. Prompt
+          Share asks login.2earl.com which 2earl account uses that address; login answers with that
           account’s internal ID only. We store the address you typed, shown only to you, and the
           account it belongs to. If no account uses the address, we tell you so, which means sharing
           shows whether an address has a 2earl account. To limit this, after several addresses
           without an account sharing is paused for a while; we keep a note of those tries for a day.
-          Prompt Share does not email the person; they find the prompt under “Shared with you”.
+          Prompt Share does not email the person; they find it under “Shared with you”.
         </p>
         <p>
           <strong>Legal basis:</strong> Art. 6(1)(b) GDPR for sharing, which you ask for; Art.
@@ -616,18 +656,18 @@
         </p>
         <p>
           Please don’t put health information, other people’s personal data or passwords and keys
-          into prompts or sessions others can see. Prompt Share refuses entries that look like keys
-          or passwords in sessions with other members.
+          into prompts, skills or sessions others can see. Prompt Share refuses entries that look
+          like keys or passwords in sessions with other members.
         </p>
         <h3>Health and other sensitive information</h3>
         <p>
-          Your own prompts and sessions may contain health information or other special categories
-          of personal data (Art. 9 GDPR), if you choose to save them. After your first sign-in on
-          promptshare.cc we ask once whether you explicitly consent to us storing such information.
-          Saying no changes nothing about the service, but then please don’t save it. We record your
-          answer, the version of the wording, and when you gave it. You can withdraw your consent at
-          any time on your Prompt Share account page; withdrawal does not affect what was stored
-          before, so delete content you no longer want us to keep.
+          Your own prompts, skills and sessions may contain health information or other special
+          categories of personal data (Art. 9 GDPR), if you choose to save them. After your first
+          sign-in on promptshare.cc we ask once whether you explicitly consent to us storing such
+          information. Saying no changes nothing about the service, but then please don’t save it.
+          We record your answer, the version of the wording, and when you gave it. You can withdraw
+          your consent at any time on your Prompt Share account page; withdrawal does not affect
+          what was stored before, so delete content you no longer want us to keep.
         </p>
         <p>
           <strong>Legal basis:</strong> Art. 9(2)(a) GDPR (explicit consent) for such information;
@@ -655,7 +695,9 @@
         <p>
           promptshare.cc uses only strictly necessary cookies: keeping you signed in, securing the
           sign-in and remembering the language you chose. These do not require consent (§ 25(2) No.
-          2 TDDDG). There are no scripts, analytics or tracking.
+          2 TDDDG). There is no analytics and no tracking. The only script is our own: it lets an AI
+          agent you use in your browser read the pages you can see there, and sends nothing to us or
+          anyone else.
         </p>
 
         <h2 id="apps">6. Apps and assistants you connect</h2>
@@ -742,6 +784,17 @@
                 <td>Until you sign out, or 12 hours unused, or 7 days at most</td>
               </tr>
               <tr>
+                <td>Password (as a hash)</td>
+                <td>Until you change or remove it, or delete your account</td>
+              </tr>
+              <tr>
+                <td>Browsers you signed in from</td>
+                <td>
+                  Until you forget them, after about 400 days without a sign-in, or until you delete
+                  your account
+                </td>
+              </tr>
+              <tr>
                 <td>App connections</td>
                 <td>Until you revoke them, or 7 days unused, or 90 days at most</td>
               </tr>
@@ -812,26 +865,32 @@
                 <td>Until you delete the notes or your account</td>
               </tr>
               <tr>
-                <td>Prompt Share: prompts, handle, sessions and entries</td>
+                <td>Prompt Share: prompts, skills, handle, sessions and entries</td>
                 <td>
                   Until you delete them or your account. Entries you wrote in other people’s
                   sessions are deleted with your account.
                 </td>
               </tr>
               <tr>
-                <td>Prompt Share: earlier versions of a prompt</td>
-                <td>The newest 10 per prompt, until you delete the prompt or your account</td>
+                <td>Prompt Share: earlier versions of a prompt or skill</td>
+                <td>The newest 10 of each, until you delete the prompt or skill or your account</td>
+              </tr>
+              <tr>
+                <td>Prompt Share: API tokens</td>
+                <td>
+                  Until you revoke them or they expire (after 1 year at most), or you delete your
+                  account
+                </td>
               </tr>
               <tr>
                 <td>Prompt Share: invitation links</td>
                 <td>7 days, or until used or revoked</td>
               </tr>
               <tr>
-                <td>Prompt Share: prompts shared with someone</td>
+                <td>Prompt Share: prompts and skills shared with someone</td>
                 <td>
-                  Until the author stops sharing, the person removes it from their list, or the
-                  prompt or either account is deleted. Tries with addresses that have no account: 1
-                  day
+                  Until the author stops sharing, the person removes it from their list, or the item
+                  or either account is deleted. Tries with addresses that have no account: 1 day
                 </td>
               </tr>
               <tr>
