@@ -11,7 +11,7 @@
 - [Careers](https://2earl.com/careers): No open roles at present; overview of the upcoming SaaS HR platform (hr.2earl.com).
 - [Contact / Meet Us First](https://2earl.com/contact): Personal introduction form for people with ideas and collaborators.
 - [MCP Gateway Guide](https://2earl.com/mcp): How to connect Claude, ChatGPT, Cursor, or any MCP client to 2earl tools.
-- [Prompt Share](https://2earl.com/promptshare): Versioned prompt library and cross-assistant working sessions via MCP.
+- [Prompt Share](https://promptshare.cc): Free MCP prompt library, agent skills (SKILL.md), and cross-assistant working sessions.
 - [Security](https://2earl.com/security): Technical and organizational security measures, EU data residency, and zero-password architecture.
 - [Privacy Policy](https://2earl.com/privacy): How 2earl handles personal data (GDPR).
 - [Terms of Service](https://2earl.com/terms): Terms governing 2earl services.
